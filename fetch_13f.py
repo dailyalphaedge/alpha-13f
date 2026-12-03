@@ -19,17 +19,22 @@ def get(url):
     return r
 
 
-def latest_13f(cik):
+def recent_13f(cik, n=2):
     data = get("https://data.sec.gov/submissions/CIK%010d.json" % int(cik)).json()
     recent = data["filings"]["recent"]
+    out = []
     for i, form in enumerate(recent["form"]):
         if form == "13F-HR":
-            return {
+            out.append({
                 "accession": recent["accessionNumber"][i],
                 "filed": recent["filingDate"][i],
                 "period": recent["reportDate"][i],
-            }
-    raise RuntimeError("No 13F-HR found")
+            })
+            if len(out) == n:
+                break
+    if not out:
+        raise RuntimeError("No 13F-HR found")
+    return out
 
 
 def find_info_table(cik, accession):
@@ -66,22 +71,85 @@ def parse_table(xml_text):
     return list(merged.values())
 
 
+def load_holdings(cik, meta):
+    url = find_info_table(cik, meta["accession"])
+    return parse_table(get(url).text)
+
+
 def build(inv):
-    meta = latest_13f(inv["cik"])
-    url = find_info_table(inv["cik"], meta["accession"])
-    rows = parse_table(get(url).text)
+    metas = recent_13f(inv["cik"], 2)
+    cur_meta = metas[0]
+    rows = load_holdings(inv["cik"], cur_meta)
+
+    prev_meta = None
+    prev_map = None
+    prev_total = 0
+    if len(metas) > 1:
+        prev_meta = metas[1]
+        prev_rows = load_holdings(inv["cik"], prev_meta)
+        prev_total = sum(r["value"] for r in prev_rows)
+        prev_map = {}
+        for r in prev_rows:
+            prev_map[(r["cusip"], r["putCall"])] = r
+
     total = sum(r["value"] for r in rows)
+    seen = set()
+    counts = {"new": 0, "added": 0, "reduced": 0, "unchanged": 0, "sold": 0}
+
     for r in rows:
         r["weight"] = round(r["value"] / total * 100, 2) if total else 0
+        key = (r["cusip"], r["putCall"])
+        seen.add(key)
+        if prev_map is None:
+            r["status"] = ""
+            r["change_shares"] = 0
+            r["change_pct"] = None
+            continue
+        p = prev_map.get(key)
+        if p is None:
+            r["status"] = "new"
+            r["change_shares"] = r["shares"]
+            r["change_pct"] = None
+        else:
+            diff = r["shares"] - p["shares"]
+            r["change_shares"] = diff
+            r["change_pct"] = round(diff / p["shares"] * 100, 1) if p["shares"] else None
+            if diff > 0:
+                r["status"] = "added"
+            elif diff < 0:
+                r["status"] = "reduced"
+            else:
+                r["status"] = "unchanged"
+        counts[r["status"]] += 1
+
+    sold = []
+    if prev_map is not None:
+        for key, p in prev_map.items():
+            if key not in seen:
+                sold.append({
+                    "name": p["name"],
+                    "cusip": p["cusip"],
+                    "putCall": p["putCall"],
+                    "shares": p["shares"],
+                    "value": p["value"],
+                })
+        sold.sort(key=lambda s: s["value"], reverse=True)
+        counts["sold"] = len(sold)
+
     rows.sort(key=lambda r: r["value"], reverse=True)
     return {
         "name": inv["name"],
         "cik": inv["cik"],
-        "period": meta["period"],
-        "filed": meta["filed"],
+        "period": cur_meta["period"],
+        "filed": cur_meta["filed"],
+        "prev_period": prev_meta["period"] if prev_meta else None,
+        "prev_filed": prev_meta["filed"] if prev_meta else None,
         "total_value": total,
+        "prev_total_value": prev_total,
         "positions": len(rows),
+        "counts": counts,
         "holdings": rows,
+        "sold": sold,
     }
 
 
@@ -91,7 +159,7 @@ def main():
     with open("docs/13f.json", "w", encoding="utf-8") as fp:
         json.dump(out, fp, ensure_ascii=False, indent=1)
     for inv in out["investors"]:
-        print(inv["name"], inv["period"], inv["positions"], "positions")
+        print(inv["name"], inv["period"], inv["positions"], "positions", inv["counts"])
 
 
 main()
