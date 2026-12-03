@@ -1,0 +1,8 @@
+name: 13F Highlights
+on: {workflow_dispatch: {}}
+jobs:
+  show:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python highlights.py
