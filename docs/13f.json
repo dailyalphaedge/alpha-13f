@@ -1,0 +1,254 @@
+{
+ "investors": [
+  {
+   "name": "Berkshire Hathaway",
+   "cik": "1067983",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "total_value": 304196581325,
+   "positions": 30,
+   "holdings": [
+    {
+     "name": "APPLE INC",
+     "cusip": "037833100",
+     "putCall": "",
+     "shares": 227917808,
+     "value": 75901188420,
+     "weight": 24.95
+    },
+    {
+     "name": "AMERICAN EXPRESS CO",
+     "cusip": "025816109",
+     "putCall": "",
+     "shares": 151610700,
+     "value": 46104813870,
+     "weight": 15.16
+    },
+    {
+     "name": "COCA COLA CO",
+     "cusip": "191216100",
+     "putCall": "",
+     "shares": 400000000,
+     "value": 34432000000,
+     "weight": 11.32
+    },
+    {
+     "name": "ALPHABET INC",
+     "cusip": "02079K305",
+     "putCall": "",
+     "shares": 78791167,
+     "value": 27110464741,
+     "weight": 8.91
+    },
+    {
+     "name": "BANK OF AMER CORP",
+     "cusip": "060505104",
+     "putCall": "",
+     "shares": 455860908,
+     "value": 24812509222,
+     "weight": 8.16
+    },
+    {
+     "name": "CHEVRON CORPORATION",
+     "cusip": "166764100",
+     "putCall": "",
+     "shares": 84375856,
+     "value": 17230393553,
+     "weight": 5.66
+    },
+    {
+     "name": "OCCIDENTAL PETE CORP",
+     "cusip": "674599105",
+     "putCall": "",
+     "shares": 264941431,
+     "value": 14656559963,
+     "weight": 4.82
+    },
+    {
+     "name": "MOODYS CORP",
+     "cusip": "615369105",
+     "putCall": "",
+     "shares": 24669778,
+     "value": 11203286284,
+     "weight": 3.68
+    },
+    {
+     "name": "CHUBB LIMITED",
+     "cusip": "H1467J104",
+     "putCall": "",
+     "shares": 34249183,
+     "value": 11139546771,
+     "weight": 3.66
+    },
+    {
+     "name": "ALPHABET INC",
+     "cusip": "02079K107",
+     "putCall": "",
+     "shares": 27188433,
+     "value": 9264186660,
+     "weight": 3.05
+    },
+    {
+     "name": "KRAFT HEINZ CO",
+     "cusip": "500754106",
+     "putCall": "",
+     "shares": 325634818,
+     "value": 7398423065,
+     "weight": 2.43
+    },
+    {
+     "name": "DELTA AIR LINES INC",
+     "cusip": "247361702",
+     "putCall": "",
+     "shares": 64450000,
+     "value": 5378997000,
+     "weight": 1.77
+    },
+    {
+     "name": "DAVITA INC",
+     "cusip": "23918K108",
+     "putCall": "",
+     "shares": 28697229,
+     "value": 5019719296,
+     "weight": 1.65
+    },
+    {
+     "name": "SIRIUSXM HOLDINGS INC",
+     "cusip": "829933100",
+     "putCall": "",
+     "shares": 124807117,
+     "value": 3230008188,
+     "weight": 1.06
+    },
+    {
+     "name": "LENNAR CORP",
+     "cusip": "526057104",
+     "putCall": "",
+     "shares": 26034436,
+     "value": 2124149633,
+     "weight": 0.7
+    },
+    {
+     "name": "KROGER CO",
+     "cusip": "501044101",
+     "putCall": "",
+     "shares": 35000000,
+     "value": 2051700000,
+     "weight": 0.67
+    },
+    {
+     "name": "VERISIGN INC",
+     "cusip": "92343E102",
+     "putCall": "",
+     "shares": 5922136,
+     "value": 1670101573,
+     "weight": 0.55
+    },
+    {
+     "name": "LIBERTY LIVE HOLDINGS INC",
+     "cusip": "530909308",
+     "putCall": "",
+     "shares": 10587143,
+     "value": 1029599657,
+     "weight": 0.34
+    },
+    {
+     "name": "ALLY FINL INC",
+     "cusip": "02005N100",
+     "putCall": "",
+     "shares": 27000000,
+     "value": 1015740001,
+     "weight": 0.33
+    },
+    {
+     "name": "NEW YORK TIMES CO MTN BE",
+     "cusip": "650111107",
+     "putCall": "",
+     "shares": 15700000,
+     "value": 1000090000,
+     "weight": 0.33
+    },
+    {
+     "name": "BENDING SPOONS SPA",
+     "cusip": "T19377109",
+     "putCall": "",
+     "shares": 20689655,
+     "value": 689379305,
+     "weight": 0.23
+    },
+    {
+     "name": "LIBERTY LIVE HOLDINGS INC",
+     "cusip": "530909100",
+     "putCall": "",
+     "shares": 4986588,
+     "value": 471930689,
+     "weight": 0.16
+    },
+    {
+     "name": "NUCOR CORP",
+     "cusip": "670346105",
+     "putCall": "",
+     "shares": 1580776,
+     "value": 369506390,
+     "weight": 0.12
+    },
+    {
+     "name": "LOUISIANA PAC CORP",
+     "cusip": "546347105",
+     "putCall": "",
+     "shares": 5664793,
+     "value": 365662388,
+     "weight": 0.12
+    },
+    {
+     "name": "CAPITAL ONE FINL CORP",
+     "cusip": "14040H105",
+     "putCall": "",
+     "shares": 1150000,
+     "value": 222030500,
+     "weight": 0.07
+    },
+    {
+     "name": "MACYS INC",
+     "cusip": "55616P104",
+     "putCall": "",
+     "shares": 7538800,
+     "value": 171658476,
+     "weight": 0.06
+    },
+    {
+     "name": "NVR INC",
+     "cusip": "62944T105",
+     "putCall": "",
+     "shares": 11112,
+     "value": 68387582,
+     "weight": 0.02
+    },
+    {
+     "name": "LENNAR CORP",
+     "cusip": "526057302",
+     "putCall": "",
+     "shares": 553000,
+     "value": 44234470,
+     "weight": 0.01
+    },
+    {
+     "name": "JEFFERIES FINANCIAL GROUP IN",
+     "cusip": "47233W109",
+     "putCall": "",
+     "shares": 433558,
+     "value": 19826607,
+     "weight": 0.01
+    },
+    {
+     "name": "D R HORTON INC",
+     "cusip": "23331A109",
+     "putCall": "",
+     "shares": 3564,
+     "value": 487021,
+     "weight": 0.0
+    }
+   ]
+  }
+ ]
+}
