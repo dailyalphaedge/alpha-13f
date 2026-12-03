@@ -13,7 +13,7 @@ MAX_SOLD = 50
 INVESTORS = [
     {"name": "Berkshire Hathaway", "cik": "1067983"},
     {"name": "Scion Asset Management", "cik": "1649339"},
-    {"name": "Pershing Square", "cik": "1336528"},
+    {"name": "Pershing Square", "cik": "2026053"},
     {"name": "Bridgewater Associates", "cik": "1350694"},
     {"name": "Duquesne Family Office", "cik": "1536411"},
     {"name": "Appaloosa", "cik": "1656456"},
