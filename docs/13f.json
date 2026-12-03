@@ -2,6 +2,7 @@
  "investors": [
   {
    "name": "Berkshire Hathaway",
+   "sec_name": "BERKSHIRE HATHAWAY INC",
    "cik": "1067983",
    "period": "2026-09-30",
    "filed": "2026-11-16",
@@ -350,6 +351,3249 @@
     }
    ],
    "sold": []
+  },
+  {
+   "name": "Scion Asset Management",
+   "sec_name": "Scion Asset Management, LLC",
+   "cik": "1649339",
+   "period": "2025-09-30",
+   "filed": "2025-11-03",
+   "prev_period": "2025-06-30",
+   "prev_filed": "2025-08-14",
+   "total_value": 1381198076,
+   "prev_total_value": 578337040,
+   "positions": 8,
+   "counts": {
+    "new": 7,
+    "added": 1,
+    "reduced": 0,
+    "unchanged": 0,
+    "sold": 14
+   },
+   "holdings": [
+    {
+     "name": "PALANTIR TECHNOLOGIES INC",
+     "cusip": "69608A108",
+     "putCall": "Put",
+     "shares": 5000000,
+     "value": 912100000,
+     "weight": 66.04,
+     "status": "new",
+     "change_shares": 5000000,
+     "change_pct": null
+    },
+    {
+     "name": "NVIDIA CORPORATION",
+     "cusip": "67066G104",
+     "putCall": "Put",
+     "shares": 1000000,
+     "value": 186580000,
+     "weight": 13.51,
+     "status": "new",
+     "change_shares": 1000000,
+     "change_pct": null
+    },
+    {
+     "name": "PFIZER INC",
+     "cusip": "717081103",
+     "putCall": "Call",
+     "shares": 6000000,
+     "value": 152880000,
+     "weight": 11.07,
+     "status": "new",
+     "change_shares": 6000000,
+     "change_pct": null
+    },
+    {
+     "name": "HALLIBURTON CO",
+     "cusip": "406216101",
+     "putCall": "Call",
+     "shares": 2500000,
+     "value": 61500000,
+     "weight": 4.45,
+     "status": "new",
+     "change_shares": 2500000,
+     "change_pct": null
+    },
+    {
+     "name": "MOLINA HEALTHCARE INC",
+     "cusip": "60855R100",
+     "putCall": "",
+     "shares": 125000,
+     "value": 23920000,
+     "weight": 1.73,
+     "status": "new",
+     "change_shares": 125000,
+     "change_pct": null
+    },
+    {
+     "name": "LULULEMON ATHLETICA INC",
+     "cusip": "550021109",
+     "putCall": "",
+     "shares": 100000,
+     "value": 17793000,
+     "weight": 1.29,
+     "change_shares": 50000,
+     "change_pct": 100.0,
+     "status": "added"
+    },
+    {
+     "name": "SLM CORP",
+     "cusip": "78442P106",
+     "putCall": "",
+     "shares": 480054,
+     "value": 13287895,
+     "weight": 0.96,
+     "status": "new",
+     "change_shares": 480054,
+     "change_pct": null
+    },
+    {
+     "name": "BRUKER CORP",
+     "cusip": "116794207",
+     "putCall": "",
+     "shares": 48334,
+     "value": 13137181,
+     "weight": 0.95,
+     "status": "new",
+     "change_shares": 48334,
+     "change_pct": null
+    }
+   ],
+   "sold": [
+    {
+     "name": "UNITEDHEALTH GROUP INC",
+     "cusip": "91324P102",
+     "putCall": "Call",
+     "shares": 350000,
+     "value": 109189500
+    },
+    {
+     "name": "REGENERON PHARMACEUTICALS",
+     "cusip": "75886F107",
+     "putCall": "Call",
+     "shares": 200000,
+     "value": 105000000
+    },
+    {
+     "name": "LULULEMON ATHLETICA INC",
+     "cusip": "550021109",
+     "putCall": "Call",
+     "shares": 400000,
+     "value": 95032000
+    },
+    {
+     "name": "META PLATFORMS INC",
+     "cusip": "30303M102",
+     "putCall": "Call",
+     "shares": 100000,
+     "value": 73809000
+    },
+    {
+     "name": "LAUDER ESTEE COS INC",
+     "cusip": "518439104",
+     "putCall": "Call",
+     "shares": 500000,
+     "value": 40400000
+    },
+    {
+     "name": "JD.COM INC",
+     "cusip": "47215P106",
+     "putCall": "Call",
+     "shares": 1000000,
+     "value": 32640000
+    },
+    {
+     "name": "ALIBABA GROUP HLDG LTD",
+     "cusip": "01609W102",
+     "putCall": "Call",
+     "shares": 250000,
+     "value": 28352500
+    },
+    {
+     "name": "ASML HOLDING N V",
+     "cusip": "N07059210",
+     "putCall": "Call",
+     "shares": 25000,
+     "value": 20034750
+    },
+    {
+     "name": "V F CORP",
+     "cusip": "918204108",
+     "putCall": "Call",
+     "shares": 1500000,
+     "value": 17625000
+    },
+    {
+     "name": "LAUDER ESTEE COS INC",
+     "cusip": "518439104",
+     "putCall": "",
+     "shares": 150000,
+     "value": 12120000
+    },
+    {
+     "name": "BRUKER CORP",
+     "cusip": "116794108",
+     "putCall": "",
+     "shares": 250000,
+     "value": 10300000
+    },
+    {
+     "name": "REGENERON PHARMACEUTICALS",
+     "cusip": "75886F107",
+     "putCall": "",
+     "shares": 15000,
+     "value": 7875000
+    },
+    {
+     "name": "MERCADOLIBRE INC",
+     "cusip": "58733R102",
+     "putCall": "",
+     "shares": 3000,
+     "value": 7840890
+    },
+    {
+     "name": "UNITEDHEALTH GROUP INC",
+     "cusip": "91324P102",
+     "putCall": "",
+     "shares": 20000,
+     "value": 6239400
+    }
+   ]
+  },
+  {
+   "name": "Pershing Square",
+   "sec_name": "Pershing Square Capital Management, L.P.",
+   "cik": "1336528",
+   "period": "2026-03-31",
+   "filed": "2026-05-15",
+   "prev_period": "2025-12-31",
+   "prev_filed": "2026-02-17",
+   "total_value": 13714299861,
+   "prev_total_value": 15526737802,
+   "positions": 11,
+   "counts": {
+    "new": 1,
+    "added": 1,
+    "reduced": 6,
+    "unchanged": 3,
+    "sold": 1
+   },
+   "holdings": [
+    {
+     "name": "BROOKFIELD CORP",
+     "cusip": "11271J107",
+     "putCall": "",
+     "shares": 59697208,
+     "value": 2415946008,
+     "weight": 17.62,
+     "change_shares": -1705881,
+     "change_pct": -2.8,
+     "status": "reduced"
+    },
+    {
+     "name": "AMAZON COM INC",
+     "cusip": "023135106",
+     "putCall": "",
+     "shares": 11451981,
+     "value": 2385104083,
+     "weight": 17.39,
+     "change_shares": 1844157,
+     "change_pct": 19.2,
+     "status": "added"
+    },
+    {
+     "name": "UBER TECHNOLOGIES INC",
+     "cusip": "90353T100",
+     "putCall": "",
+     "shares": 29958771,
+     "value": 2154934398,
+     "weight": 15.71,
+     "change_shares": -248963,
+     "change_pct": -0.8,
+     "status": "reduced"
+    },
+    {
+     "name": "MICROSOFT CORP",
+     "cusip": "594918104",
+     "putCall": "",
+     "shares": 5654078,
+     "value": 2092970053,
+     "weight": 15.26,
+     "status": "new",
+     "change_shares": 5654078,
+     "change_pct": null
+    },
+    {
+     "name": "RESTAURANT BRANDS INTL INC",
+     "cusip": "76131D103",
+     "putCall": "",
+     "shares": 22645483,
+     "value": 1673501194,
+     "weight": 12.2,
+     "change_shares": -221290,
+     "change_pct": -1.0,
+     "status": "reduced"
+    },
+    {
+     "name": "META PLATFORMS INC",
+     "cusip": "30303M102",
+     "putCall": "",
+     "shares": 2660861,
+     "value": 1522358404,
+     "weight": 11.1,
+     "change_shares": -12708,
+     "change_pct": -0.5,
+     "status": "reduced"
+    },
+    {
+     "name": "HOWARD HUGHES HOLDINGS INC",
+     "cusip": "44267T102",
+     "putCall": "",
+     "shares": 18852064,
+     "value": 1192581569,
+     "weight": 8.7,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "SEAPORT ENTMT GROUP INC",
+     "cusip": "812215200",
+     "putCall": "",
+     "shares": 5023780,
+     "value": 107910794,
+     "weight": 0.79,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "ALPHABET INC",
+     "cusip": "02079K107",
+     "putCall": "",
+     "shares": 311726,
+     "value": 89421720,
+     "weight": 0.65,
+     "change_shares": -5852145,
+     "change_pct": -94.9,
+     "status": "reduced"
+    },
+    {
+     "name": "HERTZ GLOBAL HLDGS INC",
+     "cusip": "42806J700",
+     "putCall": "",
+     "shares": 15241127,
+     "value": 70261595,
+     "weight": 0.51,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "ALPHABET INC",
+     "cusip": "02079K305",
+     "putCall": "",
+     "shares": 32376,
+     "value": 9310043,
+     "weight": 0.07,
+     "change_shares": -645921,
+     "change_pct": -95.2,
+     "status": "reduced"
+    }
+   ],
+   "sold": [
+    {
+     "name": "HILTON WORLDWIDE HLDGS INC",
+     "cusip": "43300A203",
+     "putCall": "",
+     "shares": 3028664,
+     "value": 869983734
+    }
+   ]
+  },
+  {
+   "name": "Bridgewater Associates",
+   "sec_name": "Bridgewater Associates, LP",
+   "cik": "1350694",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "prev_period": "2026-06-30",
+   "prev_filed": "2026-08-14",
+   "total_value": 22985792515,
+   "prev_total_value": 24376086530,
+   "positions": 974,
+   "counts": {
+    "new": 166,
+    "added": 481,
+    "reduced": 324,
+    "unchanged": 3,
+    "sold": 189
+   },
+   "holdings": [
+    {
+     "name": "STATE STR SPDR S&P 500 ETF T",
+     "cusip": "78462F103",
+     "putCall": "",
+     "shares": 3403317,
+     "value": 2595471644,
+     "weight": 11.29,
+     "change_shares": -1916991,
+     "change_pct": -36.0,
+     "status": "reduced"
+    },
+    {
+     "name": "ISHARES TR",
+     "cusip": "464287200",
+     "putCall": "",
+     "shares": 1508053,
+     "value": 1154942390,
+     "weight": 5.02,
+     "change_shares": -1494233,
+     "change_pct": -49.8,
+     "status": "reduced"
+    },
+    {
+     "name": "NVIDIA CORPORATION",
+     "cusip": "67066G104",
+     "putCall": "",
+     "shares": 2688221,
+     "value": 613935912,
+     "weight": 2.67,
+     "change_shares": -1177974,
+     "change_pct": -30.5,
+     "status": "reduced"
+    },
+    {
+     "name": "BROADCOM INC",
+     "cusip": "11135F101",
+     "putCall": "",
+     "shares": 1314746,
+     "value": 461725648,
+     "weight": 2.01,
+     "change_shares": -3177,
+     "change_pct": -0.2,
+     "status": "reduced"
+    },
+    {
+     "name": "LAM RESEARCH CORP",
+     "cusip": "512807306",
+     "putCall": "",
+     "shares": 1059885,
+     "value": 348182821,
+     "weight": 1.51,
+     "change_shares": 121661,
+     "change_pct": 13.0,
+     "status": "added"
+    },
+    {
+     "name": "ADVANCED MICRO DEVICES INC",
+     "cusip": "007903107",
+     "putCall": "",
+     "shares": 491337,
+     "value": 300580323,
+     "weight": 1.31,
+     "change_shares": -47295,
+     "change_pct": -8.8,
+     "status": "reduced"
+    },
+    {
+     "name": "APPLIED MATLS INC",
+     "cusip": "038222105",
+     "putCall": "",
+     "shares": 563379,
+     "value": 288100753,
+     "weight": 1.25,
+     "change_shares": 271953,
+     "change_pct": 93.3,
+     "status": "added"
+    },
+    {
+     "name": "MICRON TECHNOLOGY INC",
+     "cusip": "595112103",
+     "putCall": "",
+     "shares": 237119,
+     "value": 252557818,
+     "weight": 1.1,
+     "change_shares": 120453,
+     "change_pct": 103.2,
+     "status": "added"
+    },
+    {
+     "name": "NEWMONT CORP",
+     "cusip": "651639106",
+     "putCall": "",
+     "shares": 2103682,
+     "value": 242638682,
+     "weight": 1.06,
+     "change_shares": -591488,
+     "change_pct": -21.9,
+     "status": "reduced"
+    },
+    {
+     "name": "AMAZON COM INC",
+     "cusip": "023135106",
+     "putCall": "",
+     "shares": 970756,
+     "value": 241863857,
+     "weight": 1.05,
+     "change_shares": -1054725,
+     "change_pct": -52.1,
+     "status": "reduced"
+    },
+    {
+     "name": "ISHARES INC",
+     "cusip": "464286772",
+     "putCall": "",
+     "shares": 1256034,
+     "value": 229577895,
+     "weight": 1.0,
+     "change_shares": -128738,
+     "change_pct": -9.3,
+     "status": "reduced"
+    },
+    {
+     "name": "APPLOVIN CORP",
+     "cusip": "03831W108",
+     "putCall": "",
+     "shares": 683040,
+     "value": 198375307,
+     "weight": 0.86,
+     "change_shares": 536438,
+     "change_pct": 365.9,
+     "status": "added"
+    },
+    {
+     "name": "SHELL PLC",
+     "cusip": "780259305",
+     "putCall": "",
+     "shares": 2061329,
+     "value": 195929321,
+     "weight": 0.85,
+     "change_shares": 535166,
+     "change_pct": 35.1,
+     "status": "added"
+    },
+    {
+     "name": "VANGUARD INTL EQUITY INDEX F",
+     "cusip": "922042858",
+     "putCall": "",
+     "shares": 3176858,
+     "value": 188419448,
+     "weight": 0.82,
+     "change_shares": 430039,
+     "change_pct": 15.7,
+     "status": "added"
+    },
+    {
+     "name": "SEAGATE TECHNOLOGY HLDNGS PL",
+     "cusip": "G7997R103",
+     "putCall": "",
+     "shares": 197892,
+     "value": 182523707,
+     "weight": 0.79,
+     "change_shares": -1930,
+     "change_pct": -1.0,
+     "status": "reduced"
+    },
+    {
+     "name": "ORACLE CORP",
+     "cusip": "68389X105",
+     "putCall": "",
+     "shares": 1181393,
+     "value": 162205259,
+     "weight": 0.71,
+     "change_shares": -251574,
+     "change_pct": -17.6,
+     "status": "reduced"
+    },
+    {
+     "name": "QUALCOMM INC",
+     "cusip": "747525103",
+     "putCall": "",
+     "shares": 878115,
+     "value": 161608285,
+     "weight": 0.7,
+     "change_shares": 715649,
+     "change_pct": 440.5,
+     "status": "added"
+    },
+    {
+     "name": "META PLATFORMS INC",
+     "cusip": "30303M102",
+     "putCall": "",
+     "shares": 220004,
+     "value": 159542501,
+     "weight": 0.69,
+     "change_shares": 109921,
+     "change_pct": 99.9,
+     "status": "added"
+    },
+    {
+     "name": "PETROLEO BRASILEIRO S A",
+     "cusip": "71654V408",
+     "putCall": "",
+     "shares": 7605722,
+     "value": 158731418,
+     "weight": 0.69,
+     "change_shares": 1081169,
+     "change_pct": 16.6,
+     "status": "added"
+    },
+    {
+     "name": "ALPHABET INC",
+     "cusip": "02079K305",
+     "putCall": "",
+     "shares": 460233,
+     "value": 158356971,
+     "weight": 0.69,
+     "change_shares": -861943,
+     "change_pct": -65.2,
+     "status": "reduced"
+    },
+    {
+     "name": "JOHNSON & JOHNSON",
+     "cusip": "478160104",
+     "putCall": "",
+     "shares": 547531,
+     "value": 144953357,
+     "weight": 0.63,
+     "change_shares": -121604,
+     "change_pct": -18.2,
+     "status": "reduced"
+    },
+    {
+     "name": "ALTRIA GROUP INC",
+     "cusip": "02209S103",
+     "putCall": "",
+     "shares": 2100697,
+     "value": 141460936,
+     "weight": 0.62,
+     "change_shares": 373481,
+     "change_pct": 21.6,
+     "status": "added"
+    },
+    {
+     "name": "ISHARES INC",
+     "cusip": "46434G103",
+     "putCall": "",
+     "shares": 1649659,
+     "value": 133886324,
+     "weight": 0.58,
+     "change_shares": 321383,
+     "change_pct": 24.2,
+     "status": "added"
+    },
+    {
+     "name": "EOG RES INC",
+     "cusip": "26875P101",
+     "putCall": "",
+     "shares": 948339,
+     "value": 130643181,
+     "weight": 0.57,
+     "change_shares": 408910,
+     "change_pct": 75.8,
+     "status": "added"
+    },
+    {
+     "name": "VISA INC",
+     "cusip": "92826C839",
+     "putCall": "",
+     "shares": 357761,
+     "value": 128554260,
+     "weight": 0.56,
+     "change_shares": 276224,
+     "change_pct": 338.8,
+     "status": "added"
+    },
+    {
+     "name": "ISHARES TR",
+     "cusip": "464288588",
+     "putCall": "",
+     "shares": 1413500,
+     "value": 126677870,
+     "weight": 0.55,
+     "change_shares": 26700,
+     "change_pct": 1.9,
+     "status": "added"
+    },
+    {
+     "name": "PG&E CORP",
+     "cusip": "69331C108",
+     "putCall": "",
+     "shares": 10292059,
+     "value": 126077723,
+     "weight": 0.55,
+     "change_shares": 4360745,
+     "change_pct": 73.5,
+     "status": "added"
+    },
+    {
+     "name": "QORVO INC",
+     "cusip": "74736K101",
+     "putCall": "",
+     "shares": 1068486,
+     "value": 122320277,
+     "weight": 0.53,
+     "change_shares": 1037470,
+     "change_pct": 3345.0,
+     "status": "added"
+    },
+    {
+     "name": "BARRICK MNG CORP",
+     "cusip": "06849F108",
+     "putCall": "",
+     "shares": 2965062,
+     "value": 120589072,
+     "weight": 0.52,
+     "change_shares": -339774,
+     "change_pct": -10.3,
+     "status": "reduced"
+    },
+    {
+     "name": "SANDISK CORP",
+     "cusip": "80004C200",
+     "putCall": "",
+     "shares": 66756,
+     "value": 116148097,
+     "weight": 0.51,
+     "change_shares": 66439,
+     "change_pct": 20958.7,
+     "status": "added"
+    },
+    {
+     "name": "KENVUE INC",
+     "cusip": "49177J102",
+     "putCall": "",
+     "shares": 6520535,
+     "value": 115152648,
+     "weight": 0.5,
+     "change_shares": 6209294,
+     "change_pct": 1995.0,
+     "status": "added"
+    },
+    {
+     "name": "MICROSOFT CORP",
+     "cusip": "594918104",
+     "putCall": "",
+     "shares": 221261,
+     "value": 113484767,
+     "weight": 0.49,
+     "change_shares": -490635,
+     "change_pct": -68.9,
+     "status": "reduced"
+    },
+    {
+     "name": "ISHARES TR",
+     "cusip": "464287242",
+     "putCall": "",
+     "shares": 1095700,
+     "value": 111958626,
+     "weight": 0.49,
+     "change_shares": 45200,
+     "change_pct": 4.3,
+     "status": "added"
+    },
+    {
+     "name": "EDISON INTL",
+     "cusip": "281020107",
+     "putCall": "",
+     "shares": 2073088,
+     "value": 111387018,
+     "weight": 0.48,
+     "change_shares": 838474,
+     "change_pct": 67.9,
+     "status": "added"
+    },
+    {
+     "name": "GE VERNOVA INC",
+     "cusip": "36828A101",
+     "putCall": "",
+     "shares": 116207,
+     "value": 110453591,
+     "weight": 0.48,
+     "change_shares": -6561,
+     "change_pct": -5.3,
+     "status": "reduced"
+    },
+    {
+     "name": "ELI LILLY & CO",
+     "cusip": "532457108",
+     "putCall": "",
+     "shares": 94722,
+     "value": 109600932,
+     "weight": 0.48,
+     "change_shares": 7699,
+     "change_pct": 8.8,
+     "status": "added"
+    },
+    {
+     "name": "CONSOLIDATED EDISON INC",
+     "cusip": "209115104",
+     "putCall": "",
+     "shares": 1026213,
+     "value": 104889231,
+     "weight": 0.46,
+     "change_shares": 402572,
+     "change_pct": 64.6,
+     "status": "added"
+    },
+    {
+     "name": "THERMO FISHER SCIENTIFIC INC",
+     "cusip": "883556102",
+     "putCall": "",
+     "shares": 154647,
+     "value": 104394457,
+     "weight": 0.45,
+     "change_shares": 141699,
+     "change_pct": 1094.4,
+     "status": "added"
+    },
+    {
+     "name": "ESSENTIAL UTILS INC",
+     "cusip": "29670G102",
+     "putCall": "",
+     "shares": 2607325,
+     "value": 102181067,
+     "weight": 0.44,
+     "change_shares": 2529774,
+     "change_pct": 3262.1,
+     "status": "added"
+    },
+    {
+     "name": "DUKE ENERGY CORP NEW",
+     "cusip": "26441C204",
+     "putCall": "",
+     "shares": 874022,
+     "value": 99647248,
+     "weight": 0.43,
+     "change_shares": 431924,
+     "change_pct": 97.7,
+     "status": "added"
+    },
+    {
+     "name": "WESTERN DIGITAL CORP",
+     "cusip": "958102105",
+     "putCall": "",
+     "shares": 214026,
+     "value": 97266256,
+     "weight": 0.42,
+     "change_shares": 41611,
+     "change_pct": 24.1,
+     "status": "added"
+    },
+    {
+     "name": "VALARIS LTD",
+     "cusip": "G9460G101",
+     "putCall": "",
+     "shares": 1183658,
+     "value": 92940826,
+     "weight": 0.4,
+     "change_shares": 861945,
+     "change_pct": 267.9,
+     "status": "added"
+    },
+    {
+     "name": "MARATHON PETE CORP",
+     "cusip": "56585A102",
+     "putCall": "",
+     "shares": 232743,
+     "value": 92031237,
+     "weight": 0.4,
+     "change_shares": -116481,
+     "change_pct": -33.4,
+     "status": "reduced"
+    },
+    {
+     "name": "DOMINION ENERGY INC",
+     "cusip": "25746U109",
+     "putCall": "",
+     "shares": 1516165,
+     "value": 91758306,
+     "weight": 0.4,
+     "status": "new",
+     "change_shares": 1516165,
+     "change_pct": null
+    },
+    {
+     "name": "NISOURCE INC",
+     "cusip": "65473P105",
+     "putCall": "",
+     "shares": 2348717,
+     "value": 91599963,
+     "weight": 0.4,
+     "change_shares": 938716,
+     "change_pct": 66.6,
+     "status": "added"
+    },
+    {
+     "name": "DANAHER CORP DEL",
+     "cusip": "235851102",
+     "putCall": "",
+     "shares": 396238,
+     "value": 87786529,
+     "weight": 0.38,
+     "change_shares": 370554,
+     "change_pct": 1442.7,
+     "status": "added"
+    },
+    {
+     "name": "ISHARES INC",
+     "cusip": "46434G764",
+     "putCall": "",
+     "shares": 885173,
+     "value": 87702941,
+     "weight": 0.38,
+     "change_shares": 4657,
+     "change_pct": 0.5,
+     "status": "added"
+    },
+    {
+     "name": "REDDIT INC",
+     "cusip": "75734B100",
+     "putCall": "",
+     "shares": 614578,
+     "value": 87540490,
+     "weight": 0.38,
+     "change_shares": 357150,
+     "change_pct": 138.7,
+     "status": "added"
+    },
+    {
+     "name": "HCA HEALTHCARE INC",
+     "cusip": "40412C101",
+     "putCall": "",
+     "shares": 202141,
+     "value": 86261650,
+     "weight": 0.38,
+     "change_shares": -1063,
+     "change_pct": -0.5,
+     "status": "reduced"
+    },
+    {
+     "name": "WELLS FARGO & CO",
+     "cusip": "949746101",
+     "putCall": "",
+     "shares": 1077342,
+     "value": 86241227,
+     "weight": 0.38,
+     "change_shares": -68512,
+     "change_pct": -6.0,
+     "status": "reduced"
+    },
+    {
+     "name": "OCCIDENTAL PETE CORP",
+     "cusip": "674599105",
+     "putCall": "",
+     "shares": 1550459,
+     "value": 85771392,
+     "weight": 0.37,
+     "status": "new",
+     "change_shares": 1550459,
+     "change_pct": null
+    },
+    {
+     "name": "APPLE INC",
+     "cusip": "037833100",
+     "putCall": "",
+     "shares": 254821,
+     "value": 84860489,
+     "weight": 0.37,
+     "change_shares": -109556,
+     "change_pct": -30.1,
+     "status": "reduced"
+    },
+    {
+     "name": "TERADYNE INC",
+     "cusip": "880770102",
+     "putCall": "",
+     "shares": 208554,
+     "value": 83611384,
+     "weight": 0.36,
+     "change_shares": 109927,
+     "change_pct": 111.5,
+     "status": "added"
+    },
+    {
+     "name": "EVERSOURCE ENERGY",
+     "cusip": "30040W108",
+     "putCall": "",
+     "shares": 1265570,
+     "value": 81198971,
+     "weight": 0.35,
+     "change_shares": 70430,
+     "change_pct": 5.9,
+     "status": "added"
+    },
+    {
+     "name": "CENTENE CORP DEL",
+     "cusip": "15135B101",
+     "putCall": "",
+     "shares": 1301896,
+     "value": 80873780,
+     "weight": 0.35,
+     "change_shares": 914671,
+     "change_pct": 236.2,
+     "status": "added"
+    },
+    {
+     "name": "REGENERON PHARMACEUTICALS",
+     "cusip": "75886F107",
+     "putCall": "",
+     "shares": 105934,
+     "value": 80326574,
+     "weight": 0.35,
+     "change_shares": 54601,
+     "change_pct": 106.4,
+     "status": "added"
+    },
+    {
+     "name": "CELESTICA INC",
+     "cusip": "15101Q207",
+     "putCall": "",
+     "shares": 221623,
+     "value": 80101383,
+     "weight": 0.35,
+     "change_shares": -109066,
+     "change_pct": -33.0,
+     "status": "reduced"
+    },
+    {
+     "name": "SYNAPTICS INC",
+     "cusip": "87157D109",
+     "putCall": "",
+     "shares": 772693,
+     "value": 78347207,
+     "weight": 0.34,
+     "status": "new",
+     "change_shares": 772693,
+     "change_pct": null
+    },
+    {
+     "name": "ROKU INC",
+     "cusip": "77543R102",
+     "putCall": "",
+     "shares": 513230,
+     "value": 78154664,
+     "weight": 0.34,
+     "change_shares": 487418,
+     "change_pct": 1888.3,
+     "status": "added"
+    },
+    {
+     "name": "KLA CORP",
+     "cusip": "482480100",
+     "putCall": "",
+     "shares": 392528,
+     "value": 76515483,
+     "weight": 0.33,
+     "change_shares": 64458,
+     "change_pct": 19.6,
+     "status": "added"
+    },
+    {
+     "name": "ASML HLDG NV",
+     "cusip": "N07059210",
+     "putCall": "",
+     "shares": 42229,
+     "value": 76505012,
+     "weight": 0.33,
+     "change_shares": -19446,
+     "change_pct": -31.5,
+     "status": "reduced"
+    },
+    {
+     "name": "OVINTIV INC",
+     "cusip": "69047Q102",
+     "putCall": "",
+     "shares": 1310807,
+     "value": 75790862,
+     "weight": 0.33,
+     "change_shares": 269491,
+     "change_pct": 25.9,
+     "status": "added"
+    },
+    {
+     "name": "FORTINET INC",
+     "cusip": "34959E109",
+     "putCall": "",
+     "shares": 421877,
+     "value": 75414733,
+     "weight": 0.33,
+     "status": "new",
+     "change_shares": 421877,
+     "change_pct": null
+    },
+    {
+     "name": "DELL TECHNOLOGIES INC",
+     "cusip": "24703L202",
+     "putCall": "",
+     "shares": 135523,
+     "value": 72904598,
+     "weight": 0.32,
+     "change_shares": 123293,
+     "change_pct": 1008.1,
+     "status": "added"
+    },
+    {
+     "name": "CISCO SYS INC",
+     "cusip": "17275R102",
+     "putCall": "",
+     "shares": 661484,
+     "value": 71195523,
+     "weight": 0.31,
+     "status": "new",
+     "change_shares": 661484,
+     "change_pct": null
+    },
+    {
+     "name": "BAKER HUGHES COMPANY",
+     "cusip": "05722G100",
+     "putCall": "",
+     "shares": 1271195,
+     "value": 69788605,
+     "weight": 0.3,
+     "change_shares": 50713,
+     "change_pct": 4.2,
+     "status": "added"
+    },
+    {
+     "name": "APA CORPORATION",
+     "cusip": "03743Q108",
+     "putCall": "",
+     "shares": 1677716,
+     "value": 69692323,
+     "weight": 0.3,
+     "change_shares": 233540,
+     "change_pct": 16.2,
+     "status": "added"
+    },
+    {
+     "name": "CITIGROUP INC",
+     "cusip": "172967424",
+     "putCall": "",
+     "shares": 533689,
+     "value": 69102052,
+     "weight": 0.3,
+     "change_shares": 11023,
+     "change_pct": 2.1,
+     "status": "added"
+    },
+    {
+     "name": "UNITED THERAPEUTICS CORP DEL",
+     "cusip": "91307C102",
+     "putCall": "",
+     "shares": 125394,
+     "value": 67949755,
+     "weight": 0.3,
+     "change_shares": 14068,
+     "change_pct": 12.6,
+     "status": "added"
+    },
+    {
+     "name": "PERMIAN RESOURCES CORP",
+     "cusip": "71424F105",
+     "putCall": "",
+     "shares": 3196153,
+     "value": 67502751,
+     "weight": 0.29,
+     "change_shares": 1679198,
+     "change_pct": 110.7,
+     "status": "added"
+    },
+    {
+     "name": "SEA LTD",
+     "cusip": "81141R100",
+     "putCall": "",
+     "shares": 684309,
+     "value": 66624324,
+     "weight": 0.29,
+     "change_shares": -520254,
+     "change_pct": -43.2,
+     "status": "reduced"
+    },
+    {
+     "name": "METLIFE INC",
+     "cusip": "59156R108",
+     "putCall": "",
+     "shares": 704695,
+     "value": 66354081,
+     "weight": 0.29,
+     "change_shares": 83176,
+     "change_pct": 13.4,
+     "status": "added"
+    },
+    {
+     "name": "EXELON CORP",
+     "cusip": "30161N101",
+     "putCall": "",
+     "shares": 1637754,
+     "value": 66165262,
+     "weight": 0.29,
+     "change_shares": 1271458,
+     "change_pct": 347.1,
+     "status": "added"
+    },
+    {
+     "name": "TE CONNECTIVITY PLC",
+     "cusip": "G87052109",
+     "putCall": "",
+     "shares": 306437,
+     "value": 64682722,
+     "weight": 0.28,
+     "change_shares": -120281,
+     "change_pct": -28.2,
+     "status": "reduced"
+    },
+    {
+     "name": "SUNCOR ENERGY INC NEW",
+     "cusip": "867224107",
+     "putCall": "",
+     "shares": 926898,
+     "value": 62945814,
+     "weight": 0.27,
+     "change_shares": 218136,
+     "change_pct": 30.8,
+     "status": "added"
+    },
+    {
+     "name": "PPL CORP",
+     "cusip": "69351T106",
+     "putCall": "",
+     "shares": 1905341,
+     "value": 62666665,
+     "weight": 0.27,
+     "change_shares": 436476,
+     "change_pct": 29.7,
+     "status": "added"
+    },
+    {
+     "name": "TECHNIPFMC PLC",
+     "cusip": "G87110105",
+     "putCall": "",
+     "shares": 921498,
+     "value": 62588144,
+     "weight": 0.27,
+     "change_shares": -68343,
+     "change_pct": -6.9,
+     "status": "reduced"
+    },
+    {
+     "name": "MCKESSON CORP",
+     "cusip": "58155Q103",
+     "putCall": "",
+     "shares": 72711,
+     "value": 62081379,
+     "weight": 0.27,
+     "change_shares": 2353,
+     "change_pct": 3.3,
+     "status": "added"
+    },
+    {
+     "name": "ARISTA NETWORKS INC",
+     "cusip": "040413205",
+     "putCall": "",
+     "shares": 303649,
+     "value": 61819900,
+     "weight": 0.27,
+     "change_shares": 49374,
+     "change_pct": 19.4,
+     "status": "added"
+    },
+    {
+     "name": "HALLIBURTON CO",
+     "cusip": "406216101",
+     "putCall": "",
+     "shares": 1938993,
+     "value": 61659977,
+     "weight": 0.27,
+     "change_shares": 348708,
+     "change_pct": 21.9,
+     "status": "added"
+    },
+    {
+     "name": "AGILENT TECHNOLOGIES INC",
+     "cusip": "00846U101",
+     "putCall": "",
+     "shares": 355636,
+     "value": 61279639,
+     "weight": 0.27,
+     "change_shares": 332747,
+     "change_pct": 1453.7,
+     "status": "added"
+    },
+    {
+     "name": "ANALOG DEVICES INC",
+     "cusip": "032654105",
+     "putCall": "",
+     "shares": 146504,
+     "value": 58119602,
+     "weight": 0.25,
+     "change_shares": -56704,
+     "change_pct": -27.9,
+     "status": "reduced"
+    },
+    {
+     "name": "CIENA CORP",
+     "cusip": "171779309",
+     "putCall": "",
+     "shares": 164832,
+     "value": 57991194,
+     "weight": 0.25,
+     "change_shares": 63794,
+     "change_pct": 63.1,
+     "status": "added"
+    },
+    {
+     "name": "KEYSIGHT TECHNOLOGIES INC",
+     "cusip": "49338L103",
+     "putCall": "",
+     "shares": 158624,
+     "value": 57745481,
+     "weight": 0.25,
+     "change_shares": 75690,
+     "change_pct": 91.3,
+     "status": "added"
+    },
+    {
+     "name": "BLOCK INC",
+     "cusip": "852234103",
+     "putCall": "",
+     "shares": 757491,
+     "value": 55698313,
+     "weight": 0.24,
+     "change_shares": 344390,
+     "change_pct": 83.4,
+     "status": "added"
+    },
+    {
+     "name": "SLB LIMITED",
+     "cusip": "806857108",
+     "putCall": "",
+     "shares": 1131630,
+     "value": 55133014,
+     "weight": 0.24,
+     "change_shares": -207219,
+     "change_pct": -15.5,
+     "status": "reduced"
+    },
+    {
+     "name": "VANGUARD INDEX FDS",
+     "cusip": "922908363",
+     "putCall": "",
+     "shares": 76638,
+     "value": 53712509,
+     "weight": 0.23,
+     "change_shares": -381743,
+     "change_pct": -83.3,
+     "status": "reduced"
+    },
+    {
+     "name": "JABIL INC",
+     "cusip": "466313103",
+     "putCall": "",
+     "shares": 182638,
+     "value": 52391537,
+     "weight": 0.23,
+     "change_shares": 95112,
+     "change_pct": 108.7,
+     "status": "added"
+    },
+    {
+     "name": "T-MOBILE US INC",
+     "cusip": "872590104",
+     "putCall": "",
+     "shares": 318630,
+     "value": 51962180,
+     "weight": 0.23,
+     "change_shares": 146038,
+     "change_pct": 84.6,
+     "status": "added"
+    },
+    {
+     "name": "MASTERCARD INCORPORATED",
+     "cusip": "57636Q104",
+     "putCall": "",
+     "shares": 93267,
+     "value": 51433953,
+     "weight": 0.22,
+     "status": "new",
+     "change_shares": 93267,
+     "change_pct": null
+    },
+    {
+     "name": "NVENT ELEC PLC",
+     "cusip": "G6700G107",
+     "putCall": "",
+     "shares": 315427,
+     "value": 50585028,
+     "weight": 0.22,
+     "change_shares": 72457,
+     "change_pct": 29.8,
+     "status": "added"
+    },
+    {
+     "name": "RUBRIK INC.",
+     "cusip": "781154109",
+     "putCall": "",
+     "shares": 440392,
+     "value": 50411672,
+     "weight": 0.22,
+     "status": "new",
+     "change_shares": 440392,
+     "change_pct": null
+    },
+    {
+     "name": "COMFORT SYS USA INC",
+     "cusip": "199908104",
+     "putCall": "",
+     "shares": 29972,
+     "value": 49576385,
+     "weight": 0.22,
+     "change_shares": -18534,
+     "change_pct": -38.2,
+     "status": "reduced"
+    },
+    {
+     "name": "AMGEN INC",
+     "cusip": "031162100",
+     "putCall": "",
+     "shares": 114655,
+     "value": 48328229,
+     "weight": 0.21,
+     "change_shares": 92786,
+     "change_pct": 424.3,
+     "status": "added"
+    },
+    {
+     "name": "GILEAD SCIENCES INC",
+     "cusip": "375558103",
+     "putCall": "",
+     "shares": 321419,
+     "value": 47907502,
+     "weight": 0.21,
+     "change_shares": 30538,
+     "change_pct": 10.5,
+     "status": "added"
+    },
+    {
+     "name": "IQVIA HLDGS INC",
+     "cusip": "46266C105",
+     "putCall": "",
+     "shares": 177678,
+     "value": 47768730,
+     "weight": 0.21,
+     "change_shares": 151468,
+     "change_pct": 577.9,
+     "status": "added"
+    },
+    {
+     "name": "CROWDSTRIKE HLDGS INC",
+     "cusip": "22788C105",
+     "putCall": "",
+     "shares": 180240,
+     "value": 47718540,
+     "weight": 0.21,
+     "change_shares": 155395,
+     "change_pct": 625.5,
+     "status": "added"
+    },
+    {
+     "name": "GLOBAL PMTS INC",
+     "cusip": "37940X102",
+     "putCall": "",
+     "shares": 579413,
+     "value": 47320660,
+     "weight": 0.21,
+     "change_shares": 409283,
+     "change_pct": 240.6,
+     "status": "added"
+    },
+    {
+     "name": "TOAST INC",
+     "cusip": "888787108",
+     "putCall": "",
+     "shares": 1618512,
+     "value": 46920663,
+     "weight": 0.2,
+     "change_shares": 189537,
+     "change_pct": 13.3,
+     "status": "added"
+    },
+    {
+     "name": "RBC BEARINGS INC",
+     "cusip": "75524B104",
+     "putCall": "",
+     "shares": 92885,
+     "value": 46370979,
+     "weight": 0.2,
+     "change_shares": 35144,
+     "change_pct": 60.9,
+     "status": "added"
+    }
+   ],
+   "sold": [
+    {
+     "name": "UNION PAC CORP",
+     "cusip": "907818108",
+     "putCall": "",
+     "shares": 514266,
+     "value": 139880352
+    },
+    {
+     "name": "PACCAR INC",
+     "cusip": "693718108",
+     "putCall": "",
+     "shares": 946107,
+     "value": 113646373
+    },
+    {
+     "name": "NUTANIX INC",
+     "cusip": "67059N108",
+     "putCall": "",
+     "shares": 998761,
+     "value": 50896861
+    },
+    {
+     "name": "TEVA PHARMACEUTICAL INDS LTD",
+     "cusip": "881624209",
+     "putCall": "",
+     "shares": 1326678,
+     "value": 44947851
+    },
+    {
+     "name": "S&P GLOBAL INC",
+     "cusip": "78409V104",
+     "putCall": "",
+     "shares": 95012,
+     "value": 38694587
+    },
+    {
+     "name": "EXXON MOBIL CORP",
+     "cusip": "30231G102",
+     "putCall": "",
+     "shares": 216225,
+     "value": 29562282
+    },
+    {
+     "name": "CAPITAL ONE FINL CORP",
+     "cusip": "14040H105",
+     "putCall": "",
+     "shares": 145544,
+     "value": 29199037
+    },
+    {
+     "name": "AMETEK INC",
+     "cusip": "031100100",
+     "putCall": "",
+     "shares": 117720,
+     "value": 28481177
+    },
+    {
+     "name": "SMURFIT WESTROCK PLC",
+     "cusip": "G8267P108",
+     "putCall": "",
+     "shares": 471953,
+     "value": 21832546
+    },
+    {
+     "name": "PHILLIPS 66",
+     "cusip": "718546104",
+     "putCall": "",
+     "shares": 125491,
+     "value": 21214254
+    },
+    {
+     "name": "FEDEX CORP",
+     "cusip": "31428X106",
+     "putCall": "",
+     "shares": 66349,
+     "value": 20775862
+    },
+    {
+     "name": "CORTEVA INC",
+     "cusip": "22052L104",
+     "putCall": "",
+     "shares": 243050,
+     "value": 20583905
+    },
+    {
+     "name": "PNC FINL SVCS GROUP INC",
+     "cusip": "693475105",
+     "putCall": "",
+     "shares": 82490,
+     "value": 20310688
+    },
+    {
+     "name": "WATSCO INC",
+     "cusip": "942622200",
+     "putCall": "",
+     "shares": 47897,
+     "value": 19960117
+    },
+    {
+     "name": "WEYERHAEUSER CO",
+     "cusip": "962166104",
+     "putCall": "",
+     "shares": 821804,
+     "value": 19673988
+    },
+    {
+     "name": "EQT CORP",
+     "cusip": "26884L109",
+     "putCall": "",
+     "shares": 328455,
+     "value": 17463952
+    },
+    {
+     "name": "IDACORP INC",
+     "cusip": "451107106",
+     "putCall": "",
+     "shares": 109136,
+     "value": 16512277
+    },
+    {
+     "name": "ROCKET COS INC",
+     "cusip": "77311W101",
+     "putCall": "",
+     "shares": 1023816,
+     "value": 16125102
+    },
+    {
+     "name": "AMEREN CORP",
+     "cusip": "023608102",
+     "putCall": "",
+     "shares": 141897,
+     "value": 16040037
+    },
+    {
+     "name": "BIOMARIN PHARMACEUTICAL INC",
+     "cusip": "09061G101",
+     "putCall": "",
+     "shares": 274911,
+     "value": 15730407
+    },
+    {
+     "name": "ALLSTATE CORP",
+     "cusip": "020002101",
+     "putCall": "",
+     "shares": 56149,
+     "value": 13360093
+    },
+    {
+     "name": "US BANCORP",
+     "cusip": "902973304",
+     "putCall": "",
+     "shares": 213493,
+     "value": 12894977
+    },
+    {
+     "name": "TRAVELERS COMPANIES INC",
+     "cusip": "89417E109",
+     "putCall": "",
+     "shares": 38570,
+     "value": 12732728
+    },
+    {
+     "name": "PAN AMERN SILVER CORP",
+     "cusip": "697900108",
+     "putCall": "",
+     "shares": 277592,
+     "value": 12433346
+    },
+    {
+     "name": "MONGODB INC",
+     "cusip": "60937P106",
+     "putCall": "",
+     "shares": 36467,
+     "value": 12249265
+    },
+    {
+     "name": "ILLINOIS TOOL WKS INC",
+     "cusip": "452308109",
+     "putCall": "",
+     "shares": 44644,
+     "value": 12074863
+    },
+    {
+     "name": "RALLIANT CORP",
+     "cusip": "750940108",
+     "putCall": "",
+     "shares": 159840,
+     "value": 11769019
+    },
+    {
+     "name": "PARKER-HANNIFIN CORP",
+     "cusip": "701094104",
+     "putCall": "",
+     "shares": 12017,
+     "value": 11754068
+    },
+    {
+     "name": "LOUISIANA PAC CORP",
+     "cusip": "546347105",
+     "putCall": "",
+     "shares": 136271,
+     "value": 10719077
+    },
+    {
+     "name": "REGIONS FINANCIAL CORP NEW",
+     "cusip": "7591EP100",
+     "putCall": "",
+     "shares": 325788,
+     "value": 9838798
+    },
+    {
+     "name": "COEUR MNG INC",
+     "cusip": "192108504",
+     "putCall": "",
+     "shares": 564251,
+     "value": 9208596
+    },
+    {
+     "name": "WILLSCOT HLDGS CORP",
+     "cusip": "971378104",
+     "putCall": "",
+     "shares": 302466,
+     "value": 8729169
+    },
+    {
+     "name": "AUTODESK INC",
+     "cusip": "052769106",
+     "putCall": "",
+     "shares": 44165,
+     "value": 8586559
+    },
+    {
+     "name": "WW GRAINGER INC",
+     "cusip": "384802104",
+     "putCall": "",
+     "shares": 5680,
+     "value": 7727072
+    },
+    {
+     "name": "JPMORGAN CHASE & CO",
+     "cusip": "46625H100",
+     "putCall": "",
+     "shares": 23548,
+     "value": 7707967
+    },
+    {
+     "name": "ON HLDG AG",
+     "cusip": "H5919C104",
+     "putCall": "",
+     "shares": 206432,
+     "value": 7311821
+    },
+    {
+     "name": "UGI CORP NEW",
+     "cusip": "902681105",
+     "putCall": "",
+     "shares": 206386,
+     "value": 7128572
+    },
+    {
+     "name": "JAMES HARDIE INDS PLC",
+     "cusip": "G4253H101",
+     "putCall": "",
+     "shares": 263565,
+     "value": 6900132
+    },
+    {
+     "name": "GOLAR LNG LTD",
+     "cusip": "G9456A100",
+     "putCall": "",
+     "shares": 137215,
+     "value": 6838796
+    },
+    {
+     "name": "PILGRIMS PRIDE CORP",
+     "cusip": "72147K108",
+     "putCall": "",
+     "shares": 220951,
+     "value": 6210933
+    },
+    {
+     "name": "SONOCO PRODS CO",
+     "cusip": "835495102",
+     "putCall": "",
+     "shares": 103361,
+     "value": 5824392
+    },
+    {
+     "name": "EQUINOX GOLD CORP",
+     "cusip": "29446Y502",
+     "putCall": "",
+     "shares": 592899,
+     "value": 5762978
+    },
+    {
+     "name": "ON SEMICONDUCTOR CORP",
+     "cusip": "682189105",
+     "putCall": "",
+     "shares": 58377,
+     "value": 5518962
+    },
+    {
+     "name": "CINTAS CORP",
+     "cusip": "172908105",
+     "putCall": "",
+     "shares": 32363,
+     "value": 5504299
+    },
+    {
+     "name": "VEEVA SYS INC",
+     "cusip": "922475108",
+     "putCall": "",
+     "shares": 30709,
+     "value": 5449926
+    },
+    {
+     "name": "DT MIDSTREAM INC",
+     "cusip": "23345M107",
+     "putCall": "",
+     "shares": 36456,
+     "value": 5349553
+    },
+    {
+     "name": "AON PLC",
+     "cusip": "G0403H108",
+     "putCall": "",
+     "shares": 15663,
+     "value": 5195260
+    },
+    {
+     "name": "PEGASYSTEMS INC",
+     "cusip": "705573103",
+     "putCall": "",
+     "shares": 169146,
+     "value": 5069306
+    },
+    {
+     "name": "WARRIOR MET COAL INC",
+     "cusip": "93627C101",
+     "putCall": "",
+     "shares": 58463,
+     "value": 4744857
+    },
+    {
+     "name": "TXNM ENERGY INC",
+     "cusip": "69349H107",
+     "putCall": "",
+     "shares": 78109,
+     "value": 4435029
+    }
+   ]
+  },
+  {
+   "name": "Duquesne Family Office",
+   "sec_name": "Duquesne Family Office LLC",
+   "cik": "1536411",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "prev_period": "2026-06-30",
+   "prev_filed": "2026-08-14",
+   "total_value": 4470867,
+   "prev_total_value": 5210856,
+   "positions": 65,
+   "counts": {
+    "new": 18,
+    "added": 16,
+    "reduced": 17,
+    "unchanged": 14,
+    "sold": 48
+   },
+   "holdings": [
+    {
+     "name": "Natera Inc",
+     "cusip": "632307104",
+     "putCall": "",
+     "shares": 3160666,
+     "value": 1306335,
+     "weight": 29.22,
+     "change_shares": -25640,
+     "change_pct": -0.8,
+     "status": "reduced"
+    },
+    {
+     "name": "Seagate Technology Hldngs Pl",
+     "cusip": "G7997R103",
+     "putCall": "",
+     "shares": 341790,
+     "value": 315247,
+     "weight": 7.05,
+     "change_shares": 219790,
+     "change_pct": 180.2,
+     "status": "added"
+    },
+    {
+     "name": "Amazon Com Inc",
+     "cusip": "023135106",
+     "putCall": "",
+     "shares": 772600,
+     "value": 192493,
+     "weight": 4.31,
+     "change_shares": 231000,
+     "change_pct": 42.7,
+     "status": "added"
+    },
+    {
+     "name": "Fox Corp",
+     "cusip": "35137L105",
+     "putCall": "",
+     "shares": 3046050,
+     "value": 190835,
+     "weight": 4.27,
+     "change_shares": 841450,
+     "change_pct": 38.2,
+     "status": "added"
+    },
+    {
+     "name": "Ypf Sociedad Anonima",
+     "cusip": "984245100",
+     "putCall": "",
+     "shares": 3541897,
+     "value": 177555,
+     "weight": 3.97,
+     "change_shares": 403000,
+     "change_pct": 12.8,
+     "status": "added"
+    },
+    {
+     "name": "Unity Software Inc",
+     "cusip": "91332U101",
+     "putCall": "",
+     "shares": 3956385,
+     "value": 161935,
+     "weight": 3.62,
+     "change_shares": 3217600,
+     "change_pct": 435.5,
+     "status": "added"
+    },
+    {
+     "name": "Sea Ltd",
+     "cusip": "81141R100",
+     "putCall": "",
+     "shares": 1592765,
+     "value": 155072,
+     "weight": 3.47,
+     "change_shares": 492860,
+     "change_pct": 44.8,
+     "status": "added"
+    },
+    {
+     "name": "Ishares Inc",
+     "cusip": "464286400",
+     "putCall": "",
+     "shares": 3377570,
+     "value": 125814,
+     "weight": 2.81,
+     "change_shares": -58600,
+     "change_pct": -1.7,
+     "status": "reduced"
+    },
+    {
+     "name": "Insmed Inc",
+     "cusip": "457669307",
+     "putCall": "",
+     "shares": 1092650,
+     "value": 124715,
+     "weight": 2.79,
+     "change_shares": -332040,
+     "change_pct": -23.3,
+     "status": "reduced"
+    },
+    {
+     "name": "Amazon Com Inc",
+     "cusip": "023135106",
+     "putCall": "Call",
+     "shares": 459300,
+     "value": 114435,
+     "weight": 2.56,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Seagate Technology Hldngs Pl",
+     "cusip": "G7997R103",
+     "putCall": "Call",
+     "shares": 98000,
+     "value": 90389,
+     "weight": 2.02,
+     "status": "new",
+     "change_shares": 98000,
+     "change_pct": null
+    },
+    {
+     "name": "Revolution Medicines Inc",
+     "cusip": "76155X100",
+     "putCall": "",
+     "shares": 436287,
+     "value": 89552,
+     "weight": 2.0,
+     "change_shares": 36700,
+     "change_pct": 9.2,
+     "status": "added"
+    },
+    {
+     "name": "Bbb Foods Inc",
+     "cusip": "G0896C103",
+     "putCall": "",
+     "shares": 1647408,
+     "value": 86720,
+     "weight": 1.94,
+     "change_shares": -1254325,
+     "change_pct": -43.2,
+     "status": "reduced"
+    },
+    {
+     "name": "Stmicroelectronics N V",
+     "cusip": "861012102",
+     "putCall": "",
+     "shares": 1615380,
+     "value": 86197,
+     "weight": 1.93,
+     "change_shares": -1487500,
+     "change_pct": -47.9,
+     "status": "reduced"
+    },
+    {
+     "name": "Newamsterdam Pharma Company",
+     "cusip": "N62509109",
+     "putCall": "",
+     "shares": 3357146,
+     "value": 81646,
+     "weight": 1.83,
+     "change_shares": 287000,
+     "change_pct": 9.3,
+     "status": "added"
+    },
+    {
+     "name": "Cdw Corp",
+     "cusip": "12514G108",
+     "putCall": "",
+     "shares": 575750,
+     "value": 73788,
+     "weight": 1.65,
+     "change_shares": -168200,
+     "change_pct": -22.6,
+     "status": "reduced"
+    },
+    {
+     "name": "Insmed Inc",
+     "cusip": "457669307",
+     "putCall": "Call",
+     "shares": 550000,
+     "value": 62777,
+     "weight": 1.4,
+     "change_shares": -800000,
+     "change_pct": -59.3,
+     "status": "reduced"
+    },
+    {
+     "name": "Somnigroup International Inc",
+     "cusip": "88023U101",
+     "putCall": "",
+     "shares": 993600,
+     "value": 61712,
+     "weight": 1.38,
+     "status": "new",
+     "change_shares": 993600,
+     "change_pct": null
+    },
+    {
+     "name": "Newmont Corp",
+     "cusip": "651639106",
+     "putCall": "",
+     "shares": 380400,
+     "value": 43875,
+     "weight": 0.98,
+     "status": "new",
+     "change_shares": 380400,
+     "change_pct": null
+    },
+    {
+     "name": "Barrick Mng Corp",
+     "cusip": "06849F108",
+     "putCall": "",
+     "shares": 1054600,
+     "value": 42891,
+     "weight": 0.96,
+     "status": "new",
+     "change_shares": 1054600,
+     "change_pct": null
+    },
+    {
+     "name": "Agnico Eagle Mines Ltd",
+     "cusip": "008474108",
+     "putCall": "",
+     "shares": 231050,
+     "value": 42345,
+     "weight": 0.95,
+     "status": "new",
+     "change_shares": 231050,
+     "change_pct": null
+    },
+    {
+     "name": "Bitdeer Technologies Group",
+     "cusip": "G11448100",
+     "putCall": "",
+     "shares": 3781493,
+     "value": 39668,
+     "weight": 0.89,
+     "change_shares": -293500,
+     "change_pct": -7.2,
+     "status": "reduced"
+    },
+    {
+     "name": "Coupang Inc",
+     "cusip": "22266T109",
+     "putCall": "",
+     "shares": 2667485,
+     "value": 36998,
+     "weight": 0.83,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Western Digital Corp",
+     "cusip": "958102105",
+     "putCall": "",
+     "shares": 80960,
+     "value": 36793,
+     "weight": 0.82,
+     "status": "new",
+     "change_shares": 80960,
+     "change_pct": null
+    },
+    {
+     "name": "Hyperliquid Strategies Inc",
+     "cusip": "44916Y106",
+     "putCall": "",
+     "shares": 2941500,
+     "value": 36092,
+     "weight": 0.81,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Fox Corp",
+     "cusip": "35137L204",
+     "putCall": "",
+     "shares": 632600,
+     "value": 35615,
+     "weight": 0.8,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Fluor Corp",
+     "cusip": "343412102",
+     "putCall": "",
+     "shares": 723000,
+     "value": 34617,
+     "weight": 0.77,
+     "change_shares": -259200,
+     "change_pct": -26.4,
+     "status": "reduced"
+    },
+    {
+     "name": "Cdw Corp",
+     "cusip": "12514G108",
+     "putCall": "Call",
+     "shares": 250000,
+     "value": 32040,
+     "weight": 0.72,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Champion Homes Inc",
+     "cusip": "830830105",
+     "putCall": "",
+     "shares": 371200,
+     "value": 31812,
+     "weight": 0.71,
+     "change_shares": 116800,
+     "change_pct": 45.9,
+     "status": "added"
+    },
+    {
+     "name": "Applovin Corp",
+     "cusip": "03831W108",
+     "putCall": "",
+     "shares": 109460,
+     "value": 31790,
+     "weight": 0.71,
+     "status": "new",
+     "change_shares": 109460,
+     "change_pct": null
+    },
+    {
+     "name": "Cavco Inds Inc Del",
+     "cusip": "149568107",
+     "putCall": "",
+     "shares": 56620,
+     "value": 31722,
+     "weight": 0.71,
+     "change_shares": 17120,
+     "change_pct": 43.3,
+     "status": "added"
+    },
+    {
+     "name": "Daktronics Inc",
+     "cusip": "234264109",
+     "putCall": "",
+     "shares": 1794035,
+     "value": 31198,
+     "weight": 0.7,
+     "change_shares": 670926,
+     "change_pct": 59.7,
+     "status": "added"
+    },
+    {
+     "name": "Space Exploration Techn Corp",
+     "cusip": "84615Q103",
+     "putCall": "",
+     "shares": 202125,
+     "value": 30493,
+     "weight": 0.68,
+     "status": "new",
+     "change_shares": 202125,
+     "change_pct": null
+    },
+    {
+     "name": "Roku Inc",
+     "cusip": "77543R102",
+     "putCall": "",
+     "shares": 184055,
+     "value": 28028,
+     "weight": 0.63,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Ttm Technologies Inc",
+     "cusip": "87305R109",
+     "putCall": "",
+     "shares": 221505,
+     "value": 27210,
+     "weight": 0.61,
+     "status": "new",
+     "change_shares": 221505,
+     "change_pct": null
+    },
+    {
+     "name": "Rhythm Pharmaceuticals Inc",
+     "cusip": "76243J105",
+     "putCall": "",
+     "shares": 269900,
+     "value": 25699,
+     "weight": 0.57,
+     "change_shares": 66282,
+     "change_pct": 32.6,
+     "status": "added"
+    },
+    {
+     "name": "Humana Inc",
+     "cusip": "444859102",
+     "putCall": "",
+     "shares": 65220,
+     "value": 24886,
+     "weight": 0.56,
+     "status": "new",
+     "change_shares": 65220,
+     "change_pct": null
+    },
+    {
+     "name": "Tesla Inc",
+     "cusip": "88160R101",
+     "putCall": "Call",
+     "shares": 63000,
+     "value": 22353,
+     "weight": 0.5,
+     "change_shares": -63000,
+     "change_pct": -50.0,
+     "status": "reduced"
+    },
+    {
+     "name": "Adma Biologics Inc",
+     "cusip": "000899104",
+     "putCall": "",
+     "shares": 2212810,
+     "value": 22194,
+     "weight": 0.5,
+     "change_shares": -571300,
+     "change_pct": -20.5,
+     "status": "reduced"
+    },
+    {
+     "name": "Riot Platforms Inc",
+     "cusip": "767292105",
+     "putCall": "",
+     "shares": 905600,
+     "value": 18248,
+     "weight": 0.41,
+     "change_shares": 150800,
+     "change_pct": 20.0,
+     "status": "added"
+    },
+    {
+     "name": "Belite Bio Inc Sponsored",
+     "cusip": "07782B104",
+     "putCall": "",
+     "shares": 106100,
+     "value": 18018,
+     "weight": 0.4,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Beam Therapeutics Inc",
+     "cusip": "07373V105",
+     "putCall": "",
+     "shares": 699700,
+     "value": 17108,
+     "weight": 0.38,
+     "change_shares": 546100,
+     "change_pct": 355.5,
+     "status": "added"
+    },
+    {
+     "name": "Jbs N.V.",
+     "cusip": "N4732M103",
+     "putCall": "",
+     "shares": 1406200,
+     "value": 15876,
+     "weight": 0.36,
+     "change_shares": 750300,
+     "change_pct": 114.4,
+     "status": "added"
+    },
+    {
+     "name": "Invesco Exchange Traded Fd T",
+     "cusip": "46137V357",
+     "putCall": "",
+     "shares": 74400,
+     "value": 15477,
+     "weight": 0.35,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Relay Therapeutics Inc",
+     "cusip": "75943R102",
+     "putCall": "",
+     "shares": 852600,
+     "value": 15389,
+     "weight": 0.34,
+     "change_shares": 503600,
+     "change_pct": 144.3,
+     "status": "added"
+    },
+    {
+     "name": "Palantir Technologies Inc",
+     "cusip": "69608A108",
+     "putCall": "",
+     "shares": 80100,
+     "value": 14983,
+     "weight": 0.34,
+     "status": "new",
+     "change_shares": 80100,
+     "change_pct": null
+    },
+    {
+     "name": "Taiwan Semiconductor Manufac",
+     "cusip": "874039100",
+     "putCall": "",
+     "shares": 32700,
+     "value": 14917,
+     "weight": 0.33,
+     "change_shares": -556980,
+     "change_pct": -94.5,
+     "status": "reduced"
+    },
+    {
+     "name": "Repligen Corp",
+     "cusip": "759916109",
+     "putCall": "",
+     "shares": 77400,
+     "value": 14879,
+     "weight": 0.33,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Td Synnex Corporation",
+     "cusip": "87162W100",
+     "putCall": "",
+     "shares": 56500,
+     "value": 14512,
+     "weight": 0.32,
+     "status": "new",
+     "change_shares": 56500,
+     "change_pct": null
+    },
+    {
+     "name": "Crh Plc",
+     "cusip": "G25508105",
+     "putCall": "",
+     "shares": 159355,
+     "value": 13195,
+     "weight": 0.3,
+     "change_shares": -394200,
+     "change_pct": -71.2,
+     "status": "reduced"
+    },
+    {
+     "name": "Nuvation Bio Inc",
+     "cusip": "67080N101",
+     "putCall": "",
+     "shares": 2269900,
+     "value": 12711,
+     "weight": 0.28,
+     "change_shares": -2269900,
+     "change_pct": -50.0,
+     "status": "reduced"
+    },
+    {
+     "name": "Palo Alto Networks Inc",
+     "cusip": "697435105",
+     "putCall": "",
+     "shares": 30000,
+     "value": 11919,
+     "weight": 0.27,
+     "change_shares": -86650,
+     "change_pct": -74.3,
+     "status": "reduced"
+    },
+    {
+     "name": "Purecycle Technologies Inc",
+     "cusip": "74623V103",
+     "putCall": "",
+     "shares": 2681415,
+     "value": 11825,
+     "weight": 0.26,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Insight Enterprises Inc",
+     "cusip": "45765U103",
+     "putCall": "",
+     "shares": 67100,
+     "value": 10489,
+     "weight": 0.23,
+     "status": "new",
+     "change_shares": 67100,
+     "change_pct": null
+    },
+    {
+     "name": "Skeena Res Ltd New",
+     "cusip": "83056P715",
+     "putCall": "",
+     "shares": 300200,
+     "value": 8925,
+     "weight": 0.2,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Korsana Biosciences Inc",
+     "cusip": "23255M303",
+     "putCall": "",
+     "shares": 278561,
+     "value": 8914,
+     "weight": 0.2,
+     "status": "new",
+     "change_shares": 278561,
+     "change_pct": null
+    },
+    {
+     "name": "Olema Pharmaceuticals Inc",
+     "cusip": "68062P106",
+     "putCall": "",
+     "shares": 986827,
+     "value": 8526,
+     "weight": 0.19,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Mks Inc.",
+     "cusip": "55306N104",
+     "putCall": "",
+     "shares": 31920,
+     "value": 8470,
+     "weight": 0.19,
+     "status": "new",
+     "change_shares": 31920,
+     "change_pct": null
+    },
+    {
+     "name": "Rocket Cos Inc",
+     "cusip": "77311W101",
+     "putCall": "",
+     "shares": 652220,
+     "value": 7507,
+     "weight": 0.17,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Cogent Biosciences Inc",
+     "cusip": "19240Q201",
+     "putCall": "",
+     "shares": 221112,
+     "value": 7080,
+     "weight": 0.16,
+     "status": "new",
+     "change_shares": 221112,
+     "change_pct": null
+    },
+    {
+     "name": "Moonlake Immunotherapeutics",
+     "cusip": "61559X104",
+     "putCall": "",
+     "shares": 494000,
+     "value": 5780,
+     "weight": 0.13,
+     "status": "new",
+     "change_shares": 494000,
+     "change_pct": null
+    },
+    {
+     "name": "Eli Lilly & Co",
+     "cusip": "532457108",
+     "putCall": "",
+     "shares": 3800,
+     "value": 4397,
+     "weight": 0.1,
+     "change_shares": -8580,
+     "change_pct": -69.3,
+     "status": "reduced"
+    },
+    {
+     "name": "Aurora Innovation Inc",
+     "cusip": "051774107",
+     "putCall": "",
+     "shares": 633700,
+     "value": 3511,
+     "weight": 0.08,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
+    },
+    {
+     "name": "Dbv Technologies S A",
+     "cusip": "23306J309",
+     "putCall": "",
+     "shares": 173028,
+     "value": 2035,
+     "weight": 0.05,
+     "change_shares": -210335,
+     "change_pct": -54.9,
+     "status": "reduced"
+    },
+    {
+     "name": "Wave Life Sciences Inc",
+     "cusip": "94352A104",
+     "putCall": "",
+     "shares": 173000,
+     "value": 640,
+     "weight": 0.01,
+     "status": "new",
+     "change_shares": 173000,
+     "change_pct": null
+    }
+   ],
+   "sold": [
+    {
+     "name": "Invesco Exchange Traded Fd T",
+     "cusip": "46137V357",
+     "putCall": "Call",
+     "shares": 821000,
+     "value": 174684
+    },
+    {
+     "name": "Ishares Inc",
+     "cusip": "464286400",
+     "putCall": "Call",
+     "shares": 4228000,
+     "value": 145866
+    },
+    {
+     "name": "Alphabet Inc",
+     "cusip": "02079K305",
+     "putCall": "",
+     "shares": 336300,
+     "value": 120184
+    },
+    {
+     "name": "United Airls Hldgs Inc",
+     "cusip": "910047109",
+     "putCall": "",
+     "shares": 794795,
+     "value": 108084
+    },
+    {
+     "name": "Ishares Tr",
+     "cusip": "464287655",
+     "putCall": "Call",
+     "shares": 330000,
+     "value": 99149
+    },
+    {
+     "name": "Sandisk Corp",
+     "cusip": "80004C200",
+     "putCall": "",
+     "shares": 34900,
+     "value": 79353
+    },
+    {
+     "name": "State Str Spdr S&P 500 Etf T",
+     "cusip": "78462F103",
+     "putCall": "Call",
+     "shares": 90000,
+     "value": 67209
+    },
+    {
+     "name": "Delta Air Lines Inc",
+     "cusip": "247361702",
+     "putCall": "",
+     "shares": 603000,
+     "value": 56477
+    },
+    {
+     "name": "D R Horton Inc",
+     "cusip": "23331A109",
+     "putCall": "",
+     "shares": 299000,
+     "value": 48701
+    },
+    {
+     "name": "Advanced Micro Devices Inc",
+     "cusip": "007903107",
+     "putCall": "",
+     "shares": 72900,
+     "value": 42348
+    },
+    {
+     "name": "Cleveland-Cliffs Inc New",
+     "cusip": "185899101",
+     "putCall": "",
+     "shares": 4216184,
+     "value": 39590
+    },
+    {
+     "name": "Hut 8 Corp",
+     "cusip": "44812J104",
+     "putCall": "",
+     "shares": 314150,
+     "value": 36267
+    },
+    {
+     "name": "Caris Life Sciences Inc",
+     "cusip": "142152107",
+     "putCall": "",
+     "shares": 1894450,
+     "value": 33759
+    },
+    {
+     "name": "Global X Fds",
+     "cusip": "37950E259",
+     "putCall": "",
+     "shares": 328800,
+     "value": 30019
+    },
+    {
+     "name": "Woodward Inc",
+     "cusip": "980745103",
+     "putCall": "",
+     "shares": 67194,
+     "value": 28587
+    },
+    {
+     "name": "Meta Platforms Inc",
+     "cusip": "30303M102",
+     "putCall": "Call",
+     "shares": 50000,
+     "value": 28165
+    },
+    {
+     "name": "Protagonist Therapeutics Inc",
+     "cusip": "74366E102",
+     "putCall": "",
+     "shares": 208900,
+     "value": 25607
+    },
+    {
+     "name": "Rambus Inc Del",
+     "cusip": "750917106",
+     "putCall": "",
+     "shares": 173000,
+     "value": 22964
+    },
+    {
+     "name": "Southern Copper Corp",
+     "cusip": "84265V105",
+     "putCall": "",
+     "shares": 123060,
+     "value": 21444
+    },
+    {
+     "name": "Linde Plc",
+     "cusip": "G54950103",
+     "putCall": "",
+     "shares": 41200,
+     "value": 21380
+    },
+    {
+     "name": "Entegris Inc",
+     "cusip": "29362U104",
+     "putCall": "",
+     "shares": 118300,
+     "value": 21277
+    },
+    {
+     "name": "Teva Pharmaceutical Inds Ltd",
+     "cusip": "881624209",
+     "putCall": "",
+     "shares": 624999,
+     "value": 21175
+    },
+    {
+     "name": "Aeva Technologies Inc",
+     "cusip": "00835Q202",
+     "putCall": "",
+     "shares": 720175,
+     "value": 20683
+    },
+    {
+     "name": "Qnity Electronics Inc",
+     "cusip": "74743L100",
+     "putCall": "",
+     "shares": 125655,
+     "value": 20521
+    },
+    {
+     "name": "Equinix Inc",
+     "cusip": "29444U700",
+     "putCall": "",
+     "shares": 18450,
+     "value": 19232
+    },
+    {
+     "name": "Lam Research Corp",
+     "cusip": "512807306",
+     "putCall": "",
+     "shares": 43600,
+     "value": 18893
+    },
+    {
+     "name": "Definium Therapeutics Inc",
+     "cusip": "24477V105",
+     "putCall": "",
+     "shares": 356600,
+     "value": 16774
+    },
+    {
+     "name": "10X Genomics Inc",
+     "cusip": "88025U109",
+     "putCall": "",
+     "shares": 403100,
+     "value": 15455
+    },
+    {
+     "name": "Wabtec",
+     "cusip": "929740108",
+     "putCall": "",
+     "shares": 56595,
+     "value": 15258
+    },
+    {
+     "name": "Xenon Pharmaceuticals Inc",
+     "cusip": "98420N105",
+     "putCall": "",
+     "shares": 238600,
+     "value": 14402
+    },
+    {
+     "name": "Baidu Inc",
+     "cusip": "056752108",
+     "putCall": "",
+     "shares": 88200,
+     "value": 10080
+    },
+    {
+     "name": "Arm Holdings Plc",
+     "cusip": "042068205",
+     "putCall": "",
+     "shares": 28090,
+     "value": 9960
+    },
+    {
+     "name": "Carvana Co",
+     "cusip": "146869102",
+     "putCall": "",
+     "shares": 151000,
+     "value": 9939
+    },
+    {
+     "name": "Reddit Inc",
+     "cusip": "75734B100",
+     "putCall": "",
+     "shares": 56550,
+     "value": 9816
+    },
+    {
+     "name": "Alcoa Corp",
+     "cusip": "013872106",
+     "putCall": "",
+     "shares": 185640,
+     "value": 9679
+    },
+    {
+     "name": "Thermo Fisher Scientific Inc",
+     "cusip": "883556102",
+     "putCall": "",
+     "shares": 19200,
+     "value": 9626
+    },
+    {
+     "name": "Danaher Corp Del",
+     "cusip": "235851102",
+     "putCall": "",
+     "shares": 50300,
+     "value": 9581
+    },
+    {
+     "name": "F5 Inc",
+     "cusip": "315616102",
+     "putCall": "",
+     "shares": 22000,
+     "value": 9151
+    },
+    {
+     "name": "Vista Energy S.A.B. De C.V.",
+     "cusip": "92837L109",
+     "putCall": "",
+     "shares": 134700,
+     "value": 8594
+    },
+    {
+     "name": "Monte Rosa Therapeutics Inc",
+     "cusip": "61225M102",
+     "putCall": "",
+     "shares": 297600,
+     "value": 7202
+    },
+    {
+     "name": "Ccc Intelligent Solutions Hl",
+     "cusip": "12510Q100",
+     "putCall": "",
+     "shares": 1170900,
+     "value": 6042
+    },
+    {
+     "name": "Uwm Holdings Corporation",
+     "cusip": "91823B109",
+     "putCall": "",
+     "shares": 2583000,
+     "value": 5915
+    },
+    {
+     "name": "Navitas Semiconductor Corp",
+     "cusip": "63942X106",
+     "putCall": "",
+     "shares": 311100,
+     "value": 5575
+    },
+    {
+     "name": "Solstice Advanced Matls Inc",
+     "cusip": "83443Q103",
+     "putCall": "",
+     "shares": 62525,
+     "value": 5540
+    },
+    {
+     "name": "Ftai Aviation Ltd",
+     "cusip": "G3730V105",
+     "putCall": "",
+     "shares": 20200,
+     "value": 5465
+    },
+    {
+     "name": "Iren Limited",
+     "cusip": "Q4982L109",
+     "putCall": "",
+     "shares": 87100,
+     "value": 3983
+    },
+    {
+     "name": "Grupo Financiero Galicia S.A",
+     "cusip": "399909100",
+     "putCall": "",
+     "shares": 59500,
+     "value": 2977
+    },
+    {
+     "name": "Wave Life Sciences Ltd",
+     "cusip": "Y95308105",
+     "putCall": "",
+     "shares": 173000,
+     "value": 1005
+    }
+   ]
+  },
+  {
+   "name": "Appaloosa",
+   "sec_name": "Appaloosa LP",
+   "cik": "1656456",
+   "period": "2026-09-30",
+   "filed": "2026-11-16",
+   "prev_period": "2026-06-30",
+   "prev_filed": "2026-08-14",
+   "total_value": 7559628593,
+   "prev_total_value": 7725383349,
+   "positions": 24,
+   "counts": {
+    "new": 4,
+    "added": 6,
+    "reduced": 14,
+    "unchanged": 0,
+    "sold": 7
+   },
+   "holdings": [
+    {
+     "name": "MICRON TECHNOLOGY INC",
+     "cusip": "595112103",
+     "putCall": "",
+     "shares": 1250000,
+     "value": 1331387500,
+     "weight": 17.61,
+     "change_shares": 275000,
+     "change_pct": 28.2,
+     "status": "added"
+    },
+    {
+     "name": "AMAZON COM INC",
+     "cusip": "023135106",
+     "putCall": "",
+     "shares": 4475000,
+     "value": 1114946250,
+     "weight": 14.75,
+     "change_shares": -525000,
+     "change_pct": -10.5,
+     "status": "reduced"
+    },
+    {
+     "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+     "cusip": "874039100",
+     "putCall": "",
+     "shares": 1575000,
+     "value": 718499250,
+     "weight": 9.5,
+     "change_shares": -75000,
+     "change_pct": -4.5,
+     "status": "reduced"
+    },
+    {
+     "name": "SPACE EXPLORATION TECHN CORP",
+     "cusip": "84615Q103",
+     "putCall": "",
+     "shares": 3883329,
+     "value": 556547062,
+     "weight": 7.36,
+     "change_shares": 3658329,
+     "change_pct": 1625.9,
+     "status": "added"
+    },
+    {
+     "name": "UBER TECHNOLOGIES INC",
+     "cusip": "90353T100",
+     "putCall": "",
+     "shares": 7315000,
+     "value": 501150650,
+     "weight": 6.63,
+     "change_shares": -379071,
+     "change_pct": -4.9,
+     "status": "reduced"
+    },
+    {
+     "name": "NVIDIA CORPORATION",
+     "cusip": "67066G104",
+     "putCall": "",
+     "shares": 2000000,
+     "value": 456760000,
+     "weight": 6.04,
+     "change_shares": 475000,
+     "change_pct": 31.1,
+     "status": "added"
+    },
+    {
+     "name": "ISHARES INC",
+     "cusip": "464286772",
+     "putCall": "",
+     "shares": 2106149,
+     "value": 384961914,
+     "weight": 5.09,
+     "change_shares": -318851,
+     "change_pct": -13.1,
+     "status": "reduced"
+    },
+    {
+     "name": "META PLATFORMS INC",
+     "cusip": "30303M102",
+     "putCall": "",
+     "shares": 525000,
+     "value": 380719500,
+     "weight": 5.04,
+     "change_shares": -150000,
+     "change_pct": -22.2,
+     "status": "reduced"
+    },
+    {
+     "name": "ALPHABET INC",
+     "cusip": "02079K107",
+     "putCall": "",
+     "shares": 1000000,
+     "value": 340740000,
+     "weight": 4.51,
+     "change_shares": -850000,
+     "change_pct": -45.9,
+     "status": "reduced"
+    },
+    {
+     "name": "VISTRA CORP",
+     "cusip": "92840M102",
+     "putCall": "",
+     "shares": 2115272,
+     "value": 292647881,
+     "weight": 3.87,
+     "change_shares": -100000,
+     "change_pct": -4.5,
+     "status": "reduced"
+    },
+    {
+     "name": "LAM RESEARCH CORP",
+     "cusip": "512807306",
+     "putCall": "",
+     "shares": 625000,
+     "value": 205318750,
+     "weight": 2.72,
+     "change_shares": 242500,
+     "change_pct": 63.4,
+     "status": "added"
+    },
+    {
+     "name": "ALIBABA GROUP HLDG LTD",
+     "cusip": "01609W102",
+     "putCall": "",
+     "shares": 1850000,
+     "value": 198949000,
+     "weight": 2.63,
+     "change_shares": -150000,
+     "change_pct": -7.5,
+     "status": "reduced"
+    },
+    {
+     "name": "ORACLE CORP",
+     "cusip": "68389X105",
+     "putCall": "",
+     "shares": 1253932,
+     "value": 172164864,
+     "weight": 2.28,
+     "status": "new",
+     "change_shares": 1253932,
+     "change_pct": null
+    },
+    {
+     "name": "BOEING CO",
+     "cusip": "097023105",
+     "putCall": "",
+     "shares": 760000,
+     "value": 141398000,
+     "weight": 1.87,
+     "change_shares": -40000,
+     "change_pct": -5.0,
+     "status": "reduced"
+    },
+    {
+     "name": "NRG ENERGY INC",
+     "cusip": "629377508",
+     "putCall": "",
+     "shares": 1425000,
+     "value": 136301250,
+     "weight": 1.8,
+     "change_shares": -335000,
+     "change_pct": -19.0,
+     "status": "reduced"
+    },
+    {
+     "name": "ASML HLDG NV",
+     "cusip": "N07059210",
+     "putCall": "",
+     "shares": 65000,
+     "value": 117758550,
+     "weight": 1.56,
+     "change_shares": 15000,
+     "change_pct": 30.0,
+     "status": "added"
+    },
+    {
+     "name": "APPLIED MATLS INC",
+     "cusip": "038222105",
+     "putCall": "",
+     "shares": 225000,
+     "value": 115060500,
+     "weight": 1.52,
+     "status": "new",
+     "change_shares": 225000,
+     "change_pct": null
+    },
+    {
+     "name": "COREWEAVE INC",
+     "cusip": "21873S108",
+     "putCall": "",
+     "shares": 1215000,
+     "value": 105850800,
+     "weight": 1.4,
+     "change_shares": 136752,
+     "change_pct": 12.7,
+     "status": "added"
+    },
+    {
+     "name": "BAIDU INC",
+     "cusip": "056752108",
+     "putCall": "",
+     "shares": 1100000,
+     "value": 95557000,
+     "weight": 1.26,
+     "change_shares": -195000,
+     "change_pct": -15.1,
+     "status": "reduced"
+    },
+    {
+     "name": "MODINE MFG CO",
+     "cusip": "607828100",
+     "putCall": "",
+     "shares": 282959,
+     "value": 52969925,
+     "weight": 0.7,
+     "status": "new",
+     "change_shares": 282959,
+     "change_pct": null
+    },
+    {
+     "name": "AMERICAN AIRLINES GROUP INC",
+     "cusip": "02376R102",
+     "putCall": "",
+     "shares": 3928435,
+     "value": 52523176,
+     "weight": 0.69,
+     "change_shares": -3571565,
+     "change_pct": -47.6,
+     "status": "reduced"
+    },
+    {
+     "name": "PG&E CORP",
+     "cusip": "69331C108",
+     "putCall": "",
+     "shares": 2525000,
+     "value": 30931250,
+     "weight": 0.41,
+     "status": "new",
+     "change_shares": 2525000,
+     "change_pct": null
+    },
+    {
+     "name": "ENERGY TRANSFER L P",
+     "cusip": "29273V100",
+     "putCall": "",
+     "shares": 1497317,
+     "value": 29601957,
+     "weight": 0.39,
+     "change_shares": -78808,
+     "change_pct": -5.0,
+     "status": "reduced"
+    },
+    {
+     "name": "MPLX LP",
+     "cusip": "55336V100",
+     "putCall": "",
+     "shares": 477336,
+     "value": 26883564,
+     "weight": 0.36,
+     "change_shares": -25124,
+     "change_pct": -5.0,
+     "status": "reduced"
+    }
+   ],
+   "sold": [
+    {
+     "name": "APPLE INC",
+     "cusip": "037833100",
+     "putCall": "Put",
+     "shares": 835000,
+     "value": 241615600
+    },
+    {
+     "name": "ADVANCED MICRO DEVICES INC",
+     "cusip": "007903107",
+     "putCall": "",
+     "shares": 197500,
+     "value": 114729725
+    },
+    {
+     "name": "BROADCOM INC",
+     "cusip": "11135F101",
+     "putCall": "",
+     "shares": 150000,
+     "value": 56662500
+    },
+    {
+     "name": "QUALCOMM INC",
+     "cusip": "747525103",
+     "putCall": "",
+     "shares": 250000,
+     "value": 46197500
+    },
+    {
+     "name": "WHIRLPOOL CORP",
+     "cusip": "963320106",
+     "putCall": "",
+     "shares": 715000,
+     "value": 28185300
+    },
+    {
+     "name": "BERKSHIRE HATHAWAY INC DEL",
+     "cusip": "084670702",
+     "putCall": "Put",
+     "shares": 25000,
+     "value": 12509750
+    },
+    {
+     "name": "GOODYEAR TIRE & RUBR CO",
+     "cusip": "382550101",
+     "putCall": "",
+     "shares": 1508591,
+     "value": 9956701
+    }
+   ]
   }
  ]
 }
