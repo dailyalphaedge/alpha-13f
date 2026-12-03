@@ -7,8 +7,16 @@ if not UA:
     raise SystemExit("SEC_USER_AGENT secret is missing")
 HEADERS = {"User-Agent": UA}
 
+MAX_HOLDINGS = 100
+MAX_SOLD = 50
+
 INVESTORS = [
     {"name": "Berkshire Hathaway", "cik": "1067983"},
+    {"name": "Scion Asset Management", "cik": "1649339"},
+    {"name": "Pershing Square", "cik": "1336528"},
+    {"name": "Bridgewater Associates", "cik": "1350694"},
+    {"name": "Duquesne Family Office", "cik": "1536411"},
+    {"name": "Appaloosa", "cik": "1656456"},
 ]
 
 
@@ -21,6 +29,7 @@ def get(url):
 
 def recent_13f(cik, n=2):
     data = get("https://data.sec.gov/submissions/CIK%010d.json" % int(cik)).json()
+    sec_name = data.get("name", "")
     recent = data["filings"]["recent"]
     out = []
     for i, form in enumerate(recent["form"]):
@@ -34,7 +43,7 @@ def recent_13f(cik, n=2):
                 break
     if not out:
         raise RuntimeError("No 13F-HR found")
-    return out
+    return sec_name, out
 
 
 def find_info_table(cik, accession):
@@ -77,7 +86,7 @@ def load_holdings(cik, meta):
 
 
 def build(inv):
-    metas = recent_13f(inv["cik"], 2)
+    sec_name, metas = recent_13f(inv["cik"], 2)
     cur_meta = metas[0]
     rows = load_holdings(inv["cik"], cur_meta)
 
@@ -139,6 +148,7 @@ def build(inv):
     rows.sort(key=lambda r: r["value"], reverse=True)
     return {
         "name": inv["name"],
+        "sec_name": sec_name,
         "cik": inv["cik"],
         "period": cur_meta["period"],
         "filed": cur_meta["filed"],
@@ -148,18 +158,29 @@ def build(inv):
         "prev_total_value": prev_total,
         "positions": len(rows),
         "counts": counts,
-        "holdings": rows,
-        "sold": sold,
+        "holdings": rows[:MAX_HOLDINGS],
+        "sold": sold[:MAX_SOLD],
     }
 
 
 def main():
-    out = {"investors": [build(i) for i in INVESTORS]}
+    results = []
+    ok = 0
+    for inv in INVESTORS:
+        try:
+            res = build(inv)
+            results.append(res)
+            ok += 1
+            print("OK", inv["name"], "|", res["sec_name"], "|", res["period"],
+                  "|", res["positions"], "positions", res["counts"])
+        except Exception as e:
+            results.append({"name": inv["name"], "cik": inv["cik"], "error": str(e)[:200]})
+            print("FAILED", inv["name"], "|", e)
     os.makedirs("docs", exist_ok=True)
     with open("docs/13f.json", "w", encoding="utf-8") as fp:
-        json.dump(out, fp, ensure_ascii=False, indent=1)
-    for inv in out["investors"]:
-        print(inv["name"], inv["period"], inv["positions"], "positions", inv["counts"])
+        json.dump({"investors": results}, fp, ensure_ascii=False, indent=1)
+    if ok == 0:
+        raise SystemExit("All investors failed")
 
 
 main()
