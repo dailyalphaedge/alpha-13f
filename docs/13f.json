@@ -5,8 +5,18 @@
    "cik": "1067983",
    "period": "2026-09-30",
    "filed": "2026-11-16",
+   "prev_period": "2026-06-30",
+   "prev_filed": "2026-08-14",
    "total_value": 304196581325,
+   "prev_total_value": 299253556246,
    "positions": 30,
+   "counts": {
+    "new": 1,
+    "added": 4,
+    "reduced": 6,
+    "unchanged": 19,
+    "sold": 0
+   },
    "holdings": [
     {
      "name": "APPLE INC",
@@ -14,7 +24,10 @@
      "putCall": "",
      "shares": 227917808,
      "value": 75901188420,
-     "weight": 24.95
+     "weight": 24.95,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "AMERICAN EXPRESS CO",
@@ -22,7 +35,10 @@
      "putCall": "",
      "shares": 151610700,
      "value": 46104813870,
-     "weight": 15.16
+     "weight": 15.16,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "COCA COLA CO",
@@ -30,7 +46,10 @@
      "putCall": "",
      "shares": 400000000,
      "value": 34432000000,
-     "weight": 11.32
+     "weight": 11.32,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "ALPHABET INC",
@@ -38,7 +57,10 @@
      "putCall": "",
      "shares": 78791167,
      "value": 27110464741,
-     "weight": 8.91
+     "weight": 8.91,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "BANK OF AMER CORP",
@@ -46,7 +68,10 @@
      "putCall": "",
      "shares": 455860908,
      "value": 24812509222,
-     "weight": 8.16
+     "weight": 8.16,
+     "change_shares": -27533107,
+     "change_pct": -5.7,
+     "status": "reduced"
     },
     {
      "name": "CHEVRON CORPORATION",
@@ -54,7 +79,10 @@
      "putCall": "",
      "shares": 84375856,
      "value": 17230393553,
-     "weight": 5.66
+     "weight": 5.66,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "OCCIDENTAL PETE CORP",
@@ -62,7 +90,10 @@
      "putCall": "",
      "shares": 264941431,
      "value": 14656559963,
-     "weight": 4.82
+     "weight": 4.82,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "MOODYS CORP",
@@ -70,7 +101,10 @@
      "putCall": "",
      "shares": 24669778,
      "value": 11203286284,
-     "weight": 3.68
+     "weight": 3.68,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "CHUBB LIMITED",
@@ -78,7 +112,10 @@
      "putCall": "",
      "shares": 34249183,
      "value": 11139546771,
-     "weight": 3.66
+     "weight": 3.66,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "ALPHABET INC",
@@ -86,7 +123,10 @@
      "putCall": "",
      "shares": 27188433,
      "value": 9264186660,
-     "weight": 3.05
+     "weight": 3.05,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "KRAFT HEINZ CO",
@@ -94,7 +134,10 @@
      "putCall": "",
      "shares": 325634818,
      "value": 7398423065,
-     "weight": 2.43
+     "weight": 2.43,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "DELTA AIR LINES INC",
@@ -102,7 +145,10 @@
      "putCall": "",
      "shares": 64450000,
      "value": 5378997000,
-     "weight": 1.77
+     "weight": 1.77,
+     "change_shares": 7130000,
+     "change_pct": 12.4,
+     "status": "added"
     },
     {
      "name": "DAVITA INC",
@@ -110,7 +156,10 @@
      "putCall": "",
      "shares": 28697229,
      "value": 5019719296,
-     "weight": 1.65
+     "weight": 1.65,
+     "change_shares": -182980,
+     "change_pct": -0.6,
+     "status": "reduced"
     },
     {
      "name": "SIRIUSXM HOLDINGS INC",
@@ -118,7 +167,10 @@
      "putCall": "",
      "shares": 124807117,
      "value": 3230008188,
-     "weight": 1.06
+     "weight": 1.06,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "LENNAR CORP",
@@ -126,7 +178,10 @@
      "putCall": "",
      "shares": 26034436,
      "value": 2124149633,
-     "weight": 0.7
+     "weight": 0.7,
+     "change_shares": 12922695,
+     "change_pct": 98.6,
+     "status": "added"
     },
     {
      "name": "KROGER CO",
@@ -134,7 +189,10 @@
      "putCall": "",
      "shares": 35000000,
      "value": 2051700000,
-     "weight": 0.67
+     "weight": 0.67,
+     "change_shares": -4000000,
+     "change_pct": -10.3,
+     "status": "reduced"
     },
     {
      "name": "VERISIGN INC",
@@ -142,7 +200,10 @@
      "putCall": "",
      "shares": 5922136,
      "value": 1670101573,
-     "weight": 0.55
+     "weight": 0.55,
+     "change_shares": -3067744,
+     "change_pct": -34.1,
+     "status": "reduced"
     },
     {
      "name": "LIBERTY LIVE HOLDINGS INC",
@@ -150,7 +211,10 @@
      "putCall": "",
      "shares": 10587143,
      "value": 1029599657,
-     "weight": 0.34
+     "weight": 0.34,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "ALLY FINL INC",
@@ -158,7 +222,10 @@
      "putCall": "",
      "shares": 27000000,
      "value": 1015740001,
-     "weight": 0.33
+     "weight": 0.33,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "NEW YORK TIMES CO MTN BE",
@@ -166,7 +233,10 @@
      "putCall": "",
      "shares": 15700000,
      "value": 1000090000,
-     "weight": 0.33
+     "weight": 0.33,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "BENDING SPOONS SPA",
@@ -174,7 +244,10 @@
      "putCall": "",
      "shares": 20689655,
      "value": 689379305,
-     "weight": 0.23
+     "weight": 0.23,
+     "status": "new",
+     "change_shares": 20689655,
+     "change_pct": null
     },
     {
      "name": "LIBERTY LIVE HOLDINGS INC",
@@ -182,7 +255,10 @@
      "putCall": "",
      "shares": 4986588,
      "value": 471930689,
-     "weight": 0.16
+     "weight": 0.16,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "NUCOR CORP",
@@ -190,7 +266,10 @@
      "putCall": "",
      "shares": 1580776,
      "value": 369506390,
-     "weight": 0.12
+     "weight": 0.12,
+     "change_shares": -276976,
+     "change_pct": -14.9,
+     "status": "reduced"
     },
     {
      "name": "LOUISIANA PAC CORP",
@@ -198,7 +277,10 @@
      "putCall": "",
      "shares": 5664793,
      "value": 365662388,
-     "weight": 0.12
+     "weight": 0.12,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "CAPITAL ONE FINL CORP",
@@ -206,7 +288,10 @@
      "putCall": "",
      "shares": 1150000,
      "value": 222030500,
-     "weight": 0.07
+     "weight": 0.07,
+     "change_shares": -1850000,
+     "change_pct": -61.7,
+     "status": "reduced"
     },
     {
      "name": "MACYS INC",
@@ -214,7 +299,10 @@
      "putCall": "",
      "shares": 7538800,
      "value": 171658476,
-     "weight": 0.06
+     "weight": 0.06,
+     "change_shares": 191374,
+     "change_pct": 2.6,
+     "status": "added"
     },
     {
      "name": "NVR INC",
@@ -222,7 +310,10 @@
      "putCall": "",
      "shares": 11112,
      "value": 68387582,
-     "weight": 0.02
+     "weight": 0.02,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "LENNAR CORP",
@@ -230,7 +321,10 @@
      "putCall": "",
      "shares": 553000,
      "value": 44234470,
-     "weight": 0.01
+     "weight": 0.01,
+     "change_shares": 254883,
+     "change_pct": 85.5,
+     "status": "added"
     },
     {
      "name": "JEFFERIES FINANCIAL GROUP IN",
@@ -238,7 +332,10 @@
      "putCall": "",
      "shares": 433558,
      "value": 19826607,
-     "weight": 0.01
+     "weight": 0.01,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     },
     {
      "name": "D R HORTON INC",
@@ -246,9 +343,13 @@
      "putCall": "",
      "shares": 3564,
      "value": 487021,
-     "weight": 0.0
+     "weight": 0.0,
+     "change_shares": 0,
+     "change_pct": 0.0,
+     "status": "unchanged"
     }
-   ]
+   ],
+   "sold": []
   }
  ]
 }
