@@ -1,1 +1,23 @@
-
+name: Update 13F
+on: {schedule: [{cron: "0 14 * * 1"}], workflow_dispatch: {}}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python fetch_13f.py
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.githubusercontent.com"
+          git add docs/13f.json
+          git diff --cached --quiet || git commit -m "update 13F data"
+          git push
