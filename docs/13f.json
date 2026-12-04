@@ -2248,8 +2248,8 @@
    "filed": "2026-11-16",
    "prev_period": "2026-06-30",
    "prev_filed": "2026-08-14",
-   "total_value": 4470867,
-   "prev_total_value": 5210856,
+   "total_value": 4470867000,
+   "prev_total_value": 5210856000,
    "positions": 65,
    "counts": {
     "new": 18,
@@ -2264,7 +2264,7 @@
      "cusip": "632307104",
      "putCall": "",
      "shares": 3160666,
-     "value": 1306335,
+     "value": 1306335000,
      "weight": 29.22,
      "change_shares": -25640,
      "change_pct": -0.8,
@@ -2275,7 +2275,7 @@
      "cusip": "G7997R103",
      "putCall": "",
      "shares": 341790,
-     "value": 315247,
+     "value": 315247000,
      "weight": 7.05,
      "change_shares": 219790,
      "change_pct": 180.2,
@@ -2286,7 +2286,7 @@
      "cusip": "023135106",
      "putCall": "",
      "shares": 772600,
-     "value": 192493,
+     "value": 192493000,
      "weight": 4.31,
      "change_shares": 231000,
      "change_pct": 42.7,
@@ -2297,7 +2297,7 @@
      "cusip": "35137L105",
      "putCall": "",
      "shares": 3046050,
-     "value": 190835,
+     "value": 190835000,
      "weight": 4.27,
      "change_shares": 841450,
      "change_pct": 38.2,
@@ -2308,7 +2308,7 @@
      "cusip": "984245100",
      "putCall": "",
      "shares": 3541897,
-     "value": 177555,
+     "value": 177555000,
      "weight": 3.97,
      "change_shares": 403000,
      "change_pct": 12.8,
@@ -2319,7 +2319,7 @@
      "cusip": "91332U101",
      "putCall": "",
      "shares": 3956385,
-     "value": 161935,
+     "value": 161935000,
      "weight": 3.62,
      "change_shares": 3217600,
      "change_pct": 435.5,
@@ -2330,7 +2330,7 @@
      "cusip": "81141R100",
      "putCall": "",
      "shares": 1592765,
-     "value": 155072,
+     "value": 155072000,
      "weight": 3.47,
      "change_shares": 492860,
      "change_pct": 44.8,
@@ -2341,7 +2341,7 @@
      "cusip": "464286400",
      "putCall": "",
      "shares": 3377570,
-     "value": 125814,
+     "value": 125814000,
      "weight": 2.81,
      "change_shares": -58600,
      "change_pct": -1.7,
@@ -2352,7 +2352,7 @@
      "cusip": "457669307",
      "putCall": "",
      "shares": 1092650,
-     "value": 124715,
+     "value": 124715000,
      "weight": 2.79,
      "change_shares": -332040,
      "change_pct": -23.3,
@@ -2363,7 +2363,7 @@
      "cusip": "023135106",
      "putCall": "Call",
      "shares": 459300,
-     "value": 114435,
+     "value": 114435000,
      "weight": 2.56,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2374,7 +2374,7 @@
      "cusip": "G7997R103",
      "putCall": "Call",
      "shares": 98000,
-     "value": 90389,
+     "value": 90389000,
      "weight": 2.02,
      "status": "new",
      "change_shares": 98000,
@@ -2385,7 +2385,7 @@
      "cusip": "76155X100",
      "putCall": "",
      "shares": 436287,
-     "value": 89552,
+     "value": 89552000,
      "weight": 2.0,
      "change_shares": 36700,
      "change_pct": 9.2,
@@ -2396,7 +2396,7 @@
      "cusip": "G0896C103",
      "putCall": "",
      "shares": 1647408,
-     "value": 86720,
+     "value": 86720000,
      "weight": 1.94,
      "change_shares": -1254325,
      "change_pct": -43.2,
@@ -2407,7 +2407,7 @@
      "cusip": "861012102",
      "putCall": "",
      "shares": 1615380,
-     "value": 86197,
+     "value": 86197000,
      "weight": 1.93,
      "change_shares": -1487500,
      "change_pct": -47.9,
@@ -2418,7 +2418,7 @@
      "cusip": "N62509109",
      "putCall": "",
      "shares": 3357146,
-     "value": 81646,
+     "value": 81646000,
      "weight": 1.83,
      "change_shares": 287000,
      "change_pct": 9.3,
@@ -2429,7 +2429,7 @@
      "cusip": "12514G108",
      "putCall": "",
      "shares": 575750,
-     "value": 73788,
+     "value": 73788000,
      "weight": 1.65,
      "change_shares": -168200,
      "change_pct": -22.6,
@@ -2440,7 +2440,7 @@
      "cusip": "457669307",
      "putCall": "Call",
      "shares": 550000,
-     "value": 62777,
+     "value": 62777000,
      "weight": 1.4,
      "change_shares": -800000,
      "change_pct": -59.3,
@@ -2451,7 +2451,7 @@
      "cusip": "88023U101",
      "putCall": "",
      "shares": 993600,
-     "value": 61712,
+     "value": 61712000,
      "weight": 1.38,
      "status": "new",
      "change_shares": 993600,
@@ -2462,7 +2462,7 @@
      "cusip": "651639106",
      "putCall": "",
      "shares": 380400,
-     "value": 43875,
+     "value": 43875000,
      "weight": 0.98,
      "status": "new",
      "change_shares": 380400,
@@ -2473,7 +2473,7 @@
      "cusip": "06849F108",
      "putCall": "",
      "shares": 1054600,
-     "value": 42891,
+     "value": 42891000,
      "weight": 0.96,
      "status": "new",
      "change_shares": 1054600,
@@ -2484,7 +2484,7 @@
      "cusip": "008474108",
      "putCall": "",
      "shares": 231050,
-     "value": 42345,
+     "value": 42345000,
      "weight": 0.95,
      "status": "new",
      "change_shares": 231050,
@@ -2495,7 +2495,7 @@
      "cusip": "G11448100",
      "putCall": "",
      "shares": 3781493,
-     "value": 39668,
+     "value": 39668000,
      "weight": 0.89,
      "change_shares": -293500,
      "change_pct": -7.2,
@@ -2506,7 +2506,7 @@
      "cusip": "22266T109",
      "putCall": "",
      "shares": 2667485,
-     "value": 36998,
+     "value": 36998000,
      "weight": 0.83,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2517,7 +2517,7 @@
      "cusip": "958102105",
      "putCall": "",
      "shares": 80960,
-     "value": 36793,
+     "value": 36793000,
      "weight": 0.82,
      "status": "new",
      "change_shares": 80960,
@@ -2528,7 +2528,7 @@
      "cusip": "44916Y106",
      "putCall": "",
      "shares": 2941500,
-     "value": 36092,
+     "value": 36092000,
      "weight": 0.81,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2539,7 +2539,7 @@
      "cusip": "35137L204",
      "putCall": "",
      "shares": 632600,
-     "value": 35615,
+     "value": 35615000,
      "weight": 0.8,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2550,7 +2550,7 @@
      "cusip": "343412102",
      "putCall": "",
      "shares": 723000,
-     "value": 34617,
+     "value": 34617000,
      "weight": 0.77,
      "change_shares": -259200,
      "change_pct": -26.4,
@@ -2561,7 +2561,7 @@
      "cusip": "12514G108",
      "putCall": "Call",
      "shares": 250000,
-     "value": 32040,
+     "value": 32040000,
      "weight": 0.72,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2572,7 +2572,7 @@
      "cusip": "830830105",
      "putCall": "",
      "shares": 371200,
-     "value": 31812,
+     "value": 31812000,
      "weight": 0.71,
      "change_shares": 116800,
      "change_pct": 45.9,
@@ -2583,7 +2583,7 @@
      "cusip": "03831W108",
      "putCall": "",
      "shares": 109460,
-     "value": 31790,
+     "value": 31790000,
      "weight": 0.71,
      "status": "new",
      "change_shares": 109460,
@@ -2594,7 +2594,7 @@
      "cusip": "149568107",
      "putCall": "",
      "shares": 56620,
-     "value": 31722,
+     "value": 31722000,
      "weight": 0.71,
      "change_shares": 17120,
      "change_pct": 43.3,
@@ -2605,7 +2605,7 @@
      "cusip": "234264109",
      "putCall": "",
      "shares": 1794035,
-     "value": 31198,
+     "value": 31198000,
      "weight": 0.7,
      "change_shares": 670926,
      "change_pct": 59.7,
@@ -2616,7 +2616,7 @@
      "cusip": "84615Q103",
      "putCall": "",
      "shares": 202125,
-     "value": 30493,
+     "value": 30493000,
      "weight": 0.68,
      "status": "new",
      "change_shares": 202125,
@@ -2627,7 +2627,7 @@
      "cusip": "77543R102",
      "putCall": "",
      "shares": 184055,
-     "value": 28028,
+     "value": 28028000,
      "weight": 0.63,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2638,7 +2638,7 @@
      "cusip": "87305R109",
      "putCall": "",
      "shares": 221505,
-     "value": 27210,
+     "value": 27210000,
      "weight": 0.61,
      "status": "new",
      "change_shares": 221505,
@@ -2649,7 +2649,7 @@
      "cusip": "76243J105",
      "putCall": "",
      "shares": 269900,
-     "value": 25699,
+     "value": 25699000,
      "weight": 0.57,
      "change_shares": 66282,
      "change_pct": 32.6,
@@ -2660,7 +2660,7 @@
      "cusip": "444859102",
      "putCall": "",
      "shares": 65220,
-     "value": 24886,
+     "value": 24886000,
      "weight": 0.56,
      "status": "new",
      "change_shares": 65220,
@@ -2671,7 +2671,7 @@
      "cusip": "88160R101",
      "putCall": "Call",
      "shares": 63000,
-     "value": 22353,
+     "value": 22353000,
      "weight": 0.5,
      "change_shares": -63000,
      "change_pct": -50.0,
@@ -2682,7 +2682,7 @@
      "cusip": "000899104",
      "putCall": "",
      "shares": 2212810,
-     "value": 22194,
+     "value": 22194000,
      "weight": 0.5,
      "change_shares": -571300,
      "change_pct": -20.5,
@@ -2693,7 +2693,7 @@
      "cusip": "767292105",
      "putCall": "",
      "shares": 905600,
-     "value": 18248,
+     "value": 18248000,
      "weight": 0.41,
      "change_shares": 150800,
      "change_pct": 20.0,
@@ -2704,7 +2704,7 @@
      "cusip": "07782B104",
      "putCall": "",
      "shares": 106100,
-     "value": 18018,
+     "value": 18018000,
      "weight": 0.4,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2715,7 +2715,7 @@
      "cusip": "07373V105",
      "putCall": "",
      "shares": 699700,
-     "value": 17108,
+     "value": 17108000,
      "weight": 0.38,
      "change_shares": 546100,
      "change_pct": 355.5,
@@ -2726,7 +2726,7 @@
      "cusip": "N4732M103",
      "putCall": "",
      "shares": 1406200,
-     "value": 15876,
+     "value": 15876000,
      "weight": 0.36,
      "change_shares": 750300,
      "change_pct": 114.4,
@@ -2737,7 +2737,7 @@
      "cusip": "46137V357",
      "putCall": "",
      "shares": 74400,
-     "value": 15477,
+     "value": 15477000,
      "weight": 0.35,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2748,7 +2748,7 @@
      "cusip": "75943R102",
      "putCall": "",
      "shares": 852600,
-     "value": 15389,
+     "value": 15389000,
      "weight": 0.34,
      "change_shares": 503600,
      "change_pct": 144.3,
@@ -2759,7 +2759,7 @@
      "cusip": "69608A108",
      "putCall": "",
      "shares": 80100,
-     "value": 14983,
+     "value": 14983000,
      "weight": 0.34,
      "status": "new",
      "change_shares": 80100,
@@ -2770,7 +2770,7 @@
      "cusip": "874039100",
      "putCall": "",
      "shares": 32700,
-     "value": 14917,
+     "value": 14917000,
      "weight": 0.33,
      "change_shares": -556980,
      "change_pct": -94.5,
@@ -2781,7 +2781,7 @@
      "cusip": "759916109",
      "putCall": "",
      "shares": 77400,
-     "value": 14879,
+     "value": 14879000,
      "weight": 0.33,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2792,7 +2792,7 @@
      "cusip": "87162W100",
      "putCall": "",
      "shares": 56500,
-     "value": 14512,
+     "value": 14512000,
      "weight": 0.32,
      "status": "new",
      "change_shares": 56500,
@@ -2803,7 +2803,7 @@
      "cusip": "G25508105",
      "putCall": "",
      "shares": 159355,
-     "value": 13195,
+     "value": 13195000,
      "weight": 0.3,
      "change_shares": -394200,
      "change_pct": -71.2,
@@ -2814,7 +2814,7 @@
      "cusip": "67080N101",
      "putCall": "",
      "shares": 2269900,
-     "value": 12711,
+     "value": 12711000,
      "weight": 0.28,
      "change_shares": -2269900,
      "change_pct": -50.0,
@@ -2825,7 +2825,7 @@
      "cusip": "697435105",
      "putCall": "",
      "shares": 30000,
-     "value": 11919,
+     "value": 11919000,
      "weight": 0.27,
      "change_shares": -86650,
      "change_pct": -74.3,
@@ -2836,7 +2836,7 @@
      "cusip": "74623V103",
      "putCall": "",
      "shares": 2681415,
-     "value": 11825,
+     "value": 11825000,
      "weight": 0.26,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2847,7 +2847,7 @@
      "cusip": "45765U103",
      "putCall": "",
      "shares": 67100,
-     "value": 10489,
+     "value": 10489000,
      "weight": 0.23,
      "status": "new",
      "change_shares": 67100,
@@ -2858,7 +2858,7 @@
      "cusip": "83056P715",
      "putCall": "",
      "shares": 300200,
-     "value": 8925,
+     "value": 8925000,
      "weight": 0.2,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2869,7 +2869,7 @@
      "cusip": "23255M303",
      "putCall": "",
      "shares": 278561,
-     "value": 8914,
+     "value": 8914000,
      "weight": 0.2,
      "status": "new",
      "change_shares": 278561,
@@ -2880,7 +2880,7 @@
      "cusip": "68062P106",
      "putCall": "",
      "shares": 986827,
-     "value": 8526,
+     "value": 8526000,
      "weight": 0.19,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2891,7 +2891,7 @@
      "cusip": "55306N104",
      "putCall": "",
      "shares": 31920,
-     "value": 8470,
+     "value": 8470000,
      "weight": 0.19,
      "status": "new",
      "change_shares": 31920,
@@ -2902,7 +2902,7 @@
      "cusip": "77311W101",
      "putCall": "",
      "shares": 652220,
-     "value": 7507,
+     "value": 7507000,
      "weight": 0.17,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2913,7 +2913,7 @@
      "cusip": "19240Q201",
      "putCall": "",
      "shares": 221112,
-     "value": 7080,
+     "value": 7080000,
      "weight": 0.16,
      "status": "new",
      "change_shares": 221112,
@@ -2924,7 +2924,7 @@
      "cusip": "61559X104",
      "putCall": "",
      "shares": 494000,
-     "value": 5780,
+     "value": 5780000,
      "weight": 0.13,
      "status": "new",
      "change_shares": 494000,
@@ -2935,7 +2935,7 @@
      "cusip": "532457108",
      "putCall": "",
      "shares": 3800,
-     "value": 4397,
+     "value": 4397000,
      "weight": 0.1,
      "change_shares": -8580,
      "change_pct": -69.3,
@@ -2946,7 +2946,7 @@
      "cusip": "051774107",
      "putCall": "",
      "shares": 633700,
-     "value": 3511,
+     "value": 3511000,
      "weight": 0.08,
      "change_shares": 0,
      "change_pct": 0.0,
@@ -2957,7 +2957,7 @@
      "cusip": "23306J309",
      "putCall": "",
      "shares": 173028,
-     "value": 2035,
+     "value": 2035000,
      "weight": 0.05,
      "change_shares": -210335,
      "change_pct": -54.9,
@@ -2968,7 +2968,7 @@
      "cusip": "94352A104",
      "putCall": "",
      "shares": 173000,
-     "value": 640,
+     "value": 640000,
      "weight": 0.01,
      "status": "new",
      "change_shares": 173000,
@@ -2981,336 +2981,336 @@
      "cusip": "46137V357",
      "putCall": "Call",
      "shares": 821000,
-     "value": 174684
+     "value": 174684000
     },
     {
      "name": "Ishares Inc",
      "cusip": "464286400",
      "putCall": "Call",
      "shares": 4228000,
-     "value": 145866
+     "value": 145866000
     },
     {
      "name": "Alphabet Inc",
      "cusip": "02079K305",
      "putCall": "",
      "shares": 336300,
-     "value": 120184
+     "value": 120184000
     },
     {
      "name": "United Airls Hldgs Inc",
      "cusip": "910047109",
      "putCall": "",
      "shares": 794795,
-     "value": 108084
+     "value": 108084000
     },
     {
      "name": "Ishares Tr",
      "cusip": "464287655",
      "putCall": "Call",
      "shares": 330000,
-     "value": 99149
+     "value": 99149000
     },
     {
      "name": "Sandisk Corp",
      "cusip": "80004C200",
      "putCall": "",
      "shares": 34900,
-     "value": 79353
+     "value": 79353000
     },
     {
      "name": "State Str Spdr S&P 500 Etf T",
      "cusip": "78462F103",
      "putCall": "Call",
      "shares": 90000,
-     "value": 67209
+     "value": 67209000
     },
     {
      "name": "Delta Air Lines Inc",
      "cusip": "247361702",
      "putCall": "",
      "shares": 603000,
-     "value": 56477
+     "value": 56477000
     },
     {
      "name": "D R Horton Inc",
      "cusip": "23331A109",
      "putCall": "",
      "shares": 299000,
-     "value": 48701
+     "value": 48701000
     },
     {
      "name": "Advanced Micro Devices Inc",
      "cusip": "007903107",
      "putCall": "",
      "shares": 72900,
-     "value": 42348
+     "value": 42348000
     },
     {
      "name": "Cleveland-Cliffs Inc New",
      "cusip": "185899101",
      "putCall": "",
      "shares": 4216184,
-     "value": 39590
+     "value": 39590000
     },
     {
      "name": "Hut 8 Corp",
      "cusip": "44812J104",
      "putCall": "",
      "shares": 314150,
-     "value": 36267
+     "value": 36267000
     },
     {
      "name": "Caris Life Sciences Inc",
      "cusip": "142152107",
      "putCall": "",
      "shares": 1894450,
-     "value": 33759
+     "value": 33759000
     },
     {
      "name": "Global X Fds",
      "cusip": "37950E259",
      "putCall": "",
      "shares": 328800,
-     "value": 30019
+     "value": 30019000
     },
     {
      "name": "Woodward Inc",
      "cusip": "980745103",
      "putCall": "",
      "shares": 67194,
-     "value": 28587
+     "value": 28587000
     },
     {
      "name": "Meta Platforms Inc",
      "cusip": "30303M102",
      "putCall": "Call",
      "shares": 50000,
-     "value": 28165
+     "value": 28165000
     },
     {
      "name": "Protagonist Therapeutics Inc",
      "cusip": "74366E102",
      "putCall": "",
      "shares": 208900,
-     "value": 25607
+     "value": 25607000
     },
     {
      "name": "Rambus Inc Del",
      "cusip": "750917106",
      "putCall": "",
      "shares": 173000,
-     "value": 22964
+     "value": 22964000
     },
     {
      "name": "Southern Copper Corp",
      "cusip": "84265V105",
      "putCall": "",
      "shares": 123060,
-     "value": 21444
+     "value": 21444000
     },
     {
      "name": "Linde Plc",
      "cusip": "G54950103",
      "putCall": "",
      "shares": 41200,
-     "value": 21380
+     "value": 21380000
     },
     {
      "name": "Entegris Inc",
      "cusip": "29362U104",
      "putCall": "",
      "shares": 118300,
-     "value": 21277
+     "value": 21277000
     },
     {
      "name": "Teva Pharmaceutical Inds Ltd",
      "cusip": "881624209",
      "putCall": "",
      "shares": 624999,
-     "value": 21175
+     "value": 21175000
     },
     {
      "name": "Aeva Technologies Inc",
      "cusip": "00835Q202",
      "putCall": "",
      "shares": 720175,
-     "value": 20683
+     "value": 20683000
     },
     {
      "name": "Qnity Electronics Inc",
      "cusip": "74743L100",
      "putCall": "",
      "shares": 125655,
-     "value": 20521
+     "value": 20521000
     },
     {
      "name": "Equinix Inc",
      "cusip": "29444U700",
      "putCall": "",
      "shares": 18450,
-     "value": 19232
+     "value": 19232000
     },
     {
      "name": "Lam Research Corp",
      "cusip": "512807306",
      "putCall": "",
      "shares": 43600,
-     "value": 18893
+     "value": 18893000
     },
     {
      "name": "Definium Therapeutics Inc",
      "cusip": "24477V105",
      "putCall": "",
      "shares": 356600,
-     "value": 16774
+     "value": 16774000
     },
     {
      "name": "10X Genomics Inc",
      "cusip": "88025U109",
      "putCall": "",
      "shares": 403100,
-     "value": 15455
+     "value": 15455000
     },
     {
      "name": "Wabtec",
      "cusip": "929740108",
      "putCall": "",
      "shares": 56595,
-     "value": 15258
+     "value": 15258000
     },
     {
      "name": "Xenon Pharmaceuticals Inc",
      "cusip": "98420N105",
      "putCall": "",
      "shares": 238600,
-     "value": 14402
+     "value": 14402000
     },
     {
      "name": "Baidu Inc",
      "cusip": "056752108",
      "putCall": "",
      "shares": 88200,
-     "value": 10080
+     "value": 10080000
     },
     {
      "name": "Arm Holdings Plc",
      "cusip": "042068205",
      "putCall": "",
      "shares": 28090,
-     "value": 9960
+     "value": 9960000
     },
     {
      "name": "Carvana Co",
      "cusip": "146869102",
      "putCall": "",
      "shares": 151000,
-     "value": 9939
+     "value": 9939000
     },
     {
      "name": "Reddit Inc",
      "cusip": "75734B100",
      "putCall": "",
      "shares": 56550,
-     "value": 9816
+     "value": 9816000
     },
     {
      "name": "Alcoa Corp",
      "cusip": "013872106",
      "putCall": "",
      "shares": 185640,
-     "value": 9679
+     "value": 9679000
     },
     {
      "name": "Thermo Fisher Scientific Inc",
      "cusip": "883556102",
      "putCall": "",
      "shares": 19200,
-     "value": 9626
+     "value": 9626000
     },
     {
      "name": "Danaher Corp Del",
      "cusip": "235851102",
      "putCall": "",
      "shares": 50300,
-     "value": 9581
+     "value": 9581000
     },
     {
      "name": "F5 Inc",
      "cusip": "315616102",
      "putCall": "",
      "shares": 22000,
-     "value": 9151
+     "value": 9151000
     },
     {
      "name": "Vista Energy S.A.B. De C.V.",
      "cusip": "92837L109",
      "putCall": "",
      "shares": 134700,
-     "value": 8594
+     "value": 8594000
     },
     {
      "name": "Monte Rosa Therapeutics Inc",
      "cusip": "61225M102",
      "putCall": "",
      "shares": 297600,
-     "value": 7202
+     "value": 7202000
     },
     {
      "name": "Ccc Intelligent Solutions Hl",
      "cusip": "12510Q100",
      "putCall": "",
      "shares": 1170900,
-     "value": 6042
+     "value": 6042000
     },
     {
      "name": "Uwm Holdings Corporation",
      "cusip": "91823B109",
      "putCall": "",
      "shares": 2583000,
-     "value": 5915
+     "value": 5915000
     },
     {
      "name": "Navitas Semiconductor Corp",
      "cusip": "63942X106",
      "putCall": "",
      "shares": 311100,
-     "value": 5575
+     "value": 5575000
     },
     {
      "name": "Solstice Advanced Matls Inc",
      "cusip": "83443Q103",
      "putCall": "",
      "shares": 62525,
-     "value": 5540
+     "value": 5540000
     },
     {
      "name": "Ftai Aviation Ltd",
      "cusip": "G3730V105",
      "putCall": "",
      "shares": 20200,
-     "value": 5465
+     "value": 5465000
     },
     {
      "name": "Iren Limited",
      "cusip": "Q4982L109",
      "putCall": "",
      "shares": 87100,
-     "value": 3983
+     "value": 3983000
     },
     {
      "name": "Grupo Financiero Galicia S.A",
      "cusip": "399909100",
      "putCall": "",
      "shares": 59500,
-     "value": 2977
+     "value": 2977000
     },
     {
      "name": "Wave Life Sciences Ltd",
      "cusip": "Y95308105",
      "putCall": "",
      "shares": 173000,
-     "value": 1005
+     "value": 1005000
     }
    ]
   },
