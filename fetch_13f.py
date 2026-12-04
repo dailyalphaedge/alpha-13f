@@ -80,9 +80,19 @@ def parse_table(xml_text):
     return list(merged.values())
 
 
+def fix_units(rows):
+    import statistics
+    prices = [r["value"] / r["shares"] for r in rows if r["shares"] > 0 and r["value"] > 0]
+    if prices and statistics.median(prices) < 1:
+        for r in rows:
+            r["value"] = r["value"] * 1000
+        print("NOTE: values looked like thousands, scaled x1000")
+    return rows
+
+
 def load_holdings(cik, meta):
     url = find_info_table(cik, meta["accession"])
-    return parse_table(get(url).text)
+    return fix_units(parse_table(get(url).text))
 
 
 def build(inv):
